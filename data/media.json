@@ -46,5 +46,170 @@
     "thumb": "/media/atlungstad-golf/thumb.jpg",
     "source": "higgsfield",
     "video": "/media/atlungstad-golf/aerial.mp4"
+  },
+  "arendal-omegn-golfklubb": {
+    "poster": "/media/arendal-omegn-golfklubb/poster.jpg",
+    "thumb": "/media/arendal-omegn-golfklubb/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "asker-golfklubb": {
+    "poster": "/media/asker-golfklubb/poster.jpg",
+    "thumb": "/media/asker-golfklubb/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "aurskog-golfpark": {
+    "poster": "/media/aurskog-golfpark/poster.jpg",
+    "thumb": "/media/aurskog-golfpark/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "baerum-golfklubb": {
+    "poster": "/media/baerum-golfklubb/poster.jpg",
+    "thumb": "/media/baerum-golfklubb/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "bentsrod": {
+    "poster": "/media/bentsrod/poster.jpg",
+    "thumb": "/media/bentsrod/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "bjavann": {
+    "poster": "/media/bjavann/poster.jpg",
+    "thumb": "/media/bjavann/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "bodo-golfpark": {
+    "poster": "/media/bodo-golfpark/poster.jpg",
+    "thumb": "/media/bodo-golfpark/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "borre-golfbane": {
+    "poster": "/media/borre-golfbane/poster.jpg",
+    "thumb": "/media/borre-golfbane/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "drammen-golfklubb": {
+    "poster": "/media/drammen-golfklubb/poster.jpg",
+    "thumb": "/media/drammen-golfklubb/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "drobak-golfklubb": {
+    "poster": "/media/drobak-golfklubb/poster.jpg",
+    "thumb": "/media/drobak-golfklubb/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "evje-golfpark": {
+    "poster": "/media/evje-golfpark/poster.jpg",
+    "thumb": "/media/evje-golfpark/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "gamle-fredrikstad-golfklubb": {
+    "poster": "/media/gamle-fredrikstad-golfklubb/poster.jpg",
+    "thumb": "/media/gamle-fredrikstad-golfklubb/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "hafjell-golf": {
+    "poster": "/media/hafjell-golf/poster.jpg",
+    "thumb": "/media/hafjell-golf/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "haga-golfklubb": {
+    "poster": "/media/haga-golfklubb/poster.jpg",
+    "thumb": "/media/haga-golfklubb/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "haugaland-golfbane-sveio": {
+    "poster": "/media/haugaland-golfbane-sveio/poster.jpg",
+    "thumb": "/media/haugaland-golfbane-sveio/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "hauger-golfklubb": {
+    "poster": "/media/hauger-golfklubb/poster.jpg",
+    "thumb": "/media/hauger-golfklubb/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "hevingen-golfbane": {
+    "poster": "/media/hevingen-golfbane/poster.jpg",
+    "thumb": "/media/hevingen-golfbane/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "kjekstad-golfklubb": {
+    "poster": "/media/kjekstad-golfklubb/poster.jpg",
+    "thumb": "/media/kjekstad-golfklubb/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "kongsberg-golfbane": {
+    "poster": "/media/kongsberg-golfbane/poster.jpg",
+    "thumb": "/media/kongsberg-golfbane/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "nes-golfklubb": {
+    "poster": "/media/nes-golfklubb/poster.jpg",
+    "thumb": "/media/nes-golfklubb/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "norsjo-golfpark": {
+    "poster": "/media/norsjo-golfpark/poster.jpg",
+    "thumb": "/media/norsjo-golfpark/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "notteroy-golfklubb": {
+    "poster": "/media/notteroy-golfklubb/poster.jpg",
+    "thumb": "/media/notteroy-golfklubb/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "onsoy-golfbane": {
+    "poster": "/media/onsoy-golfbane/poster.jpg",
+    "thumb": "/media/onsoy-golfbane/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "sandefjord-golfklubb": {
+    "poster": "/media/sandefjord-golfklubb/poster.jpg",
+    "thumb": "/media/sandefjord-golfklubb/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "sandnes-golfklubb-baerheim-golfpark": {
+    "poster": "/media/sandnes-golfklubb-baerheim-golfpark/poster.jpg",
+    "thumb": "/media/sandnes-golfklubb-baerheim-golfpark/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "sola-golfklubb": {
+    "poster": "/media/sola-golfklubb/poster.jpg",
+    "thumb": "/media/sola-golfklubb/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "solum-golfbane": {
+    "poster": "/media/solum-golfbane/poster.jpg",
+    "thumb": "/media/solum-golfbane/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "sorknes-golf": {
+    "poster": "/media/sorknes-golf/poster.jpg",
+    "thumb": "/media/sorknes-golf/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "stavanger-golfklubb": {
+    "poster": "/media/stavanger-golfklubb/poster.jpg",
+    "thumb": "/media/stavanger-golfklubb/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "stiklestad-golfklubb": {
+    "poster": "/media/stiklestad-golfklubb/poster.jpg",
+    "thumb": "/media/stiklestad-golfklubb/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "stjordal-golfklubb": {
+    "poster": "/media/stjordal-golfklubb/poster.jpg",
+    "thumb": "/media/stjordal-golfklubb/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "tyrifjord-golfklubb": {
+    "poster": "/media/tyrifjord-golfklubb/poster.jpg",
+    "thumb": "/media/tyrifjord-golfklubb/thumb.jpg",
+    "source": "higgsfield"
+  },
+  "vestfold-golfklubb": {
+    "poster": "/media/vestfold-golfklubb/poster.jpg",
+    "thumb": "/media/vestfold-golfklubb/thumb.jpg",
+    "source": "higgsfield"
   }
 }
