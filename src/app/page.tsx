@@ -6,7 +6,6 @@ import { CoursePlan } from "@/components/CoursePlan";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Reveal } from "@/components/Reveal";
 import { CourseMap } from "@/components/CourseMap";
-import { HeroSearch } from "@/components/HeroSearch";
 import { CourseMedia } from "@/components/CourseMedia";
 
 const HERO_SLUG = "lofoten-golf-links";
@@ -39,8 +38,11 @@ export default function Home() {
             <div className="absolute inset-0">
               <CourseMedia course={hero} geometry={heroGeo} variant="hero" priority />
             </div>
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/45 to-ink/5" />
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink via-transparent to-ink/50" />
+            {/* Calm, directional shading: dark where text sits, open elsewhere */}
+            <div className="pointer-events-none absolute inset-0 bg-ink/20" />
+            <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgba(14,20,17,0.88)_0%,rgba(14,20,17,0.62)_32%,rgba(14,20,17,0.15)_62%,transparent_80%)]" />
+            <div className="pointer-events-none absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-ink/70 to-transparent" />
+            <div className="pointer-events-none absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-ink to-transparent" />
           </>
         ) : (
           <>
@@ -50,26 +52,45 @@ export default function Home() {
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-ink via-ink/80 to-transparent md:via-ink/40" />
           </>
         )}
-        <div className="relative mx-auto flex min-h-[100svh] max-w-[1440px] flex-col justify-end px-6 pb-14 pt-32 md:px-10 md:pb-20">
-          <p className="eyebrow text-fog">Norges golfbaner · Redaksjonelt vurdert</p>
-          <h1 className="font-display mt-6 max-w-[14ch] text-[13vw] leading-[0.92] text-bone md:text-[7.2vw]">
-            Hver bane i&nbsp;landet, <span className="text-bone/45">målt og vurdert.</span>
-          </h1>
-          <div className="mt-10 flex flex-col gap-10 md:mt-14 md:flex-row md:items-end md:justify-between">
-            <HeroSearch />
-            <Link href={`/baner/${hero.slug}`} className="group max-w-xs text-right">
-              <span className="eyebrow block text-fog">På kartet nå</span>
-              <span className="font-display mt-2 block text-2xl text-bone group-hover:text-bone/60">{hero.name}</span>
-              <span className="tnum mt-1 block text-xs text-fog">
-                {hero.lat.toFixed(3).replace(".", ",")}° N · {hero.lng.toFixed(3).replace(".", ",")}° Ø
+        <div className="relative mx-auto flex min-h-[100svh] max-w-[1440px] flex-col px-6 md:px-10">
+          <div className="flex flex-1 flex-col justify-end pb-16 pt-32 md:pb-24">
+            <p className="eyebrow text-bone/60">Golfbanen.no — Norge</p>
+            <h1 className="font-display mt-5 max-w-[16ch] text-[2.75rem] leading-[1.02] text-bone sm:text-6xl md:text-[5.25rem] md:leading-[0.98]">
+              Norges golfbaner, samlet og vurdert.
+            </h1>
+            <p className="mt-6 max-w-md text-base leading-relaxed text-bone/70 md:text-lg">
+              {courses.length} baner fra Østfold til Finnmark — med banekart, vanskelighetsgrad og redaksjonelle vurderinger.
+            </p>
+            <div className="mt-10 flex flex-wrap items-center gap-3">
+              <Link
+                href="/baner"
+                className="inline-flex h-12 items-center gap-2 rounded-full bg-bone px-6 text-sm font-medium text-ink transition-colors hover:bg-paper"
+              >
+                Utforsk banene <span aria-hidden>→</span>
+              </Link>
+              <Link
+                href="/kart"
+                className="inline-flex h-12 items-center rounded-full border border-bone/25 bg-ink/30 px-6 text-sm font-medium text-bone backdrop-blur-sm transition-colors hover:border-bone/60"
+              >
+                Åpne kartet
+              </Link>
+            </div>
+          </div>
+
+          <div className="hairline grid grid-cols-3 gap-6 border-t py-6 md:grid-cols-12 md:py-8">
+            <Stat label="Baner" value={courses.length} />
+            <Stat label="Fylker" value={counties.length} />
+            <Stat label="Kartlagte hull" value={courses.reduce((s, c) => s + c.mappedHoles, 0).toLocaleString("nb-NO")} />
+            <Link
+              href={`/baner/${hero.slug}`}
+              className="group col-span-3 flex items-end justify-between gap-4 md:col-span-4 md:col-start-9 md:flex-col md:items-end md:justify-end md:text-right"
+            >
+              <span className="eyebrow text-bone/50">I bildet</span>
+              <span className="text-sm font-medium text-bone transition-colors group-hover:text-bone/60">
+                {hero.name} <span aria-hidden className="text-bone/50">↗</span>
               </span>
             </Link>
           </div>
-          <dl className="hairline tnum mt-14 grid grid-cols-3 border-t pt-6 md:max-w-2xl">
-            <div><dt className="eyebrow text-fog">Baner</dt><dd className="font-display mt-2 text-3xl md:text-4xl">{courses.length}</dd></div>
-            <div><dt className="eyebrow text-fog">Fylker</dt><dd className="font-display mt-2 text-3xl md:text-4xl">{counties.length}</dd></div>
-            <div><dt className="eyebrow text-fog">Kartlagte hull</dt><dd className="font-display mt-2 text-3xl md:text-4xl">{courses.reduce((s, c) => s + c.mappedHoles, 0).toLocaleString("nb-NO")}</dd></div>
-          </dl>
         </div>
       </section>
 
@@ -120,6 +141,15 @@ export default function Home() {
         </section>
       </div>
     </>
+  );
+}
+
+function Stat({ label, value }: { label: string; value: number | string }) {
+  return (
+    <div className="md:col-span-2">
+      <p className="eyebrow text-bone/50">{label}</p>
+      <p className="font-display tnum mt-2 text-2xl text-bone md:text-[1.75rem]">{value}</p>
+    </div>
   );
 }
 
