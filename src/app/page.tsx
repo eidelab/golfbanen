@@ -51,15 +51,15 @@ export default function Home() {
           </>
         )}
         <div className="relative mx-auto flex min-h-[100svh] max-w-[1440px] flex-col justify-end px-6 pb-14 pt-32 md:px-10 md:pb-20">
-          <p className="eyebrow text-brass">Norges golfbaner · Redaksjonelt vurdert</p>
+          <p className="eyebrow text-fog">Norges golfbaner · Redaksjonelt vurdert</p>
           <h1 className="font-display mt-6 max-w-[14ch] text-[13vw] leading-[0.92] text-bone md:text-[7.2vw]">
-            Hver bane i&nbsp;landet, <em className="text-brass-light">målt</em> og vurdert.
+            Hver bane i&nbsp;landet, <span className="text-bone/45">målt og vurdert.</span>
           </h1>
           <div className="mt-10 flex flex-col gap-10 md:mt-14 md:flex-row md:items-end md:justify-between">
             <HeroSearch />
             <Link href={`/baner/${hero.slug}`} className="group max-w-xs text-right">
               <span className="eyebrow block text-fog">På kartet nå</span>
-              <span className="font-display mt-2 block text-2xl text-bone group-hover:text-brass-light">{hero.name}</span>
+              <span className="font-display mt-2 block text-2xl text-bone group-hover:text-bone/60">{hero.name}</span>
               <span className="tnum mt-1 block text-xs text-fog">
                 {hero.lat.toFixed(3).replace(".", ",")}° N · {hero.lng.toFixed(3).replace(".", ",")}° Ø
               </span>
@@ -76,7 +76,7 @@ export default function Home() {
       <div className="mx-auto max-w-[1440px] px-6 md:px-10">
         {/* Featured */}
         <section className="pt-28 md:pt-40">
-          <SectionHeading index="01" eyebrow="Utvalgt" title={<>Banene som definerer <em>norsk golf</em></>} aside="Redaksjonens utvalg — fra skogsbanene på Østlandet til links i nord." />
+          <SectionHeading index="01" eyebrow="Utvalgt" title={<>Banene som definerer <span className="text-bone/45">norsk golf</span></>} aside="Redaksjonens utvalg — fra skogsbanene på Østlandet til links i nord." />
           <ul className="mt-14 grid grid-cols-1 gap-x-6 gap-y-14 sm:grid-cols-2 lg:grid-cols-4">
             {featured.map((c, i) => (
               <Reveal as="li" key={c.slug} delay={(i % 4) * 90}>
@@ -88,7 +88,7 @@ export default function Home() {
 
         {/* Lists */}
         <section className="pt-28 md:pt-40">
-          <SectionHeading index="02" eyebrow="Topplister" title="Rangert" aside={<Link href="/om-ratingene" className="border-b border-brass/50 pb-0.5 hover:text-bone">Slik vurderer vi →</Link>} />
+          <SectionHeading index="02" eyebrow="Topplister" title="Rangert" aside={<Link href="/om-ratingene" className="border-b border-bone/40 pb-0.5 hover:text-bone">Slik vurderer vi →</Link>} />
           <div className="mt-14 grid grid-cols-1 gap-14 md:grid-cols-3 md:gap-8">
             <RankList title="Høyest rangert" items={top.map((c) => ({ slug: c.slug, name: c.name, place: c.county, value: c.ratings!.overall }))} />
             <RankList title="Mest krevende" note="18+ hull" items={hardest.map((c) => ({ slug: c.slug, name: c.name, place: c.county, value: c.difficultyIndex! }))} />
@@ -98,7 +98,7 @@ export default function Home() {
 
         {/* Map teaser */}
         <section className="pt-28 md:pt-40">
-          <SectionHeading index="03" eyebrow="Kart" title="Fra Mandal til Nordkapp" aside={<Link href="/kart" className="border-b border-brass/50 pb-0.5 hover:text-bone">Åpne fullskjermskart →</Link>} />
+          <SectionHeading index="03" eyebrow="Kart" title="Fra Mandal til Nordkapp" aside={<Link href="/kart" className="border-b border-bone/40 pb-0.5 hover:text-bone">Åpne fullskjermskart →</Link>} />
           <Reveal className="hairline mt-14 border">
             <CourseMap courses={toMapCourses()} className="h-[70vh] min-h-[480px]" />
           </Reveal>
@@ -111,7 +111,7 @@ export default function Home() {
             {landsdeler.map(([name, n]) => (
               <li key={name} className="hairline border-b">
                 <Link href={`/baner?landsdel=${encodeURIComponent(name)}`} className="group flex items-baseline justify-between py-6 md:py-8">
-                  <span className="font-display text-4xl text-bone transition-all duration-500 group-hover:translate-x-3 group-hover:text-brass-light md:text-7xl">{name}</span>
+                  <span className="font-display text-4xl text-bone transition-all duration-500 group-hover:translate-x-3 group-hover:text-bone/60 md:text-7xl">{name}</span>
                   <span className="eyebrow tnum text-fog">{n} baner</span>
                 </Link>
               </li>
@@ -127,7 +127,7 @@ function RankList({ title, note, items }: { title: string; note?: string; items:
   return (
     <div>
       <div className="flex items-baseline justify-between">
-        <h3 className="eyebrow text-brass">{title}</h3>
+        <h3 className="eyebrow text-fog">{title}</h3>
         {note && <span className="eyebrow text-fog">{note}</span>}
       </div>
       <ol className="mt-6">
@@ -136,7 +136,7 @@ function RankList({ title, note, items }: { title: string; note?: string; items:
             <Link href={`/baner/${it.slug}`} className="group flex items-baseline gap-4 py-4">
               <span className="tnum w-5 text-xs text-fog">{i + 1}</span>
               <span className="flex-1">
-                <span className="font-display block text-xl leading-tight text-bone group-hover:text-brass-light">{it.name}</span>
+                <span className="font-display block text-xl leading-tight text-bone group-hover:text-bone/60">{it.name}</span>
                 <span className="text-xs text-fog">{it.place}</span>
               </span>
               <span className="font-display tnum text-xl text-bone">{fmtRating(it.value)}</span>

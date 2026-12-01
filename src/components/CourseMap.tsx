@@ -113,7 +113,7 @@ export function CourseMap({
             source: "courses",
             paint: {
               "circle-radius": ["case", ["==", ["get", "focus"], 1], 16, ["==", ["get", "rated"], 1], 10, 7],
-              "circle-color": "#b89a5e",
+              "circle-color": "#eee8dc",
               "circle-opacity": 0.14,
             },
           });
@@ -123,7 +123,7 @@ export function CourseMap({
             source: "courses",
             paint: {
               "circle-radius": ["case", ["==", ["get", "focus"], 1], 6, ["==", ["get", "rated"], 1], 4, 2.6],
-              "circle-color": ["case", ["==", ["get", "rated"], 1], "#d4bc8a", "#b89a5e"],
+              "circle-color": ["case", ["==", ["get", "rated"], 1], "#f6f2ea", "#8c9389"],
               "circle-stroke-color": "#0e1411",
               "circle-stroke-width": 1,
             },
@@ -164,11 +164,11 @@ export function CourseMap({
           <p className="eyebrow text-fog">{sel.place}</p>
           <p className="font-display mt-2 pr-10 text-3xl leading-tight text-bone">{sel.name}</p>
           <dl className="tnum mt-4 flex gap-6 text-xs text-bone/60">
-            <div><dt>Rating</dt><dd className="font-display mt-1 text-xl text-brass-light">{fmtRating(sel.rating)}</dd></div>
+            <div><dt>Rating</dt><dd className="font-display mt-1 text-xl text-bone">{fmtRating(sel.rating)}</dd></div>
             <div><dt>Vanskelighet</dt><dd className="font-display mt-1 text-xl text-bone">{fmtRating(sel.difficulty)}</dd></div>
             <div><dt>Hull</dt><dd className="font-display mt-1 text-xl text-bone">{fmtNum(sel.holes)}</dd></div>
           </dl>
-          <Link href={`/baner/${sel.slug}`} className="eyebrow mt-6 inline-block border-b border-brass pb-1 text-brass">
+          <Link href={`/baner/${sel.slug}`} className="eyebrow mt-6 inline-block border-b border-bone/40 pb-1 text-fog">
             Se banen →
           </Link>
         </div>

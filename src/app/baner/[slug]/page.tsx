@@ -58,10 +58,10 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
               </>
             )}
           </nav>
-          <p className="eyebrow text-brass">{place || "Norge"}</p>
+          <p className="eyebrow text-fog">{place || "Norge"}</p>
           <h1 className="font-display mt-4 max-w-[16ch] text-6xl leading-[0.92] text-bone md:text-[8vw]">{c.name}</h1>
           <div className="mt-8 flex flex-col justify-between gap-6 md:flex-row md:items-end">
-            {c.tagline ? <p className="font-display max-w-lg text-2xl italic text-bone/80 md:text-3xl">{c.tagline}</p> : <span />}
+            {c.tagline ? <p className="max-w-lg text-xl text-bone/75 md:text-2xl">{c.tagline}</p> : <span />}
             <p className="tnum text-xs text-fog">
               {c.lat.toFixed(4).replace(".", ",")}° N · {c.lng.toFixed(4).replace(".", ",")}° Ø
               {c.media.source === "placeholder" && <span className="ml-3 text-bone/40">Banekart fra OpenStreetMap</span>}
@@ -78,7 +78,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
             { label: "Par", value: fmtNum(c.par) },
             { label: "Lengde", value: c.lengthMeters ? `${fmtNum(c.lengthMeters)} m` : "—", note: lengthNote },
             { label: "Vanskelighet", value: fmtRating(c.difficultyIndex), note: c.ratingStatus === "beregnet" ? "beregnet indeks" : undefined },
-            { label: "Rating", value: <span className="text-brass-light">{fmtRating(c.ratings?.overall)}</span> },
+            { label: "Rating", value: <span className="text-bone">{fmtRating(c.ratings?.overall)}</span> },
             { label: "Areal", value: `${fmtNum(Math.round(c.areaHa))} ha` },
           ]}
         />
@@ -88,10 +88,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
           <div className="col-span-12 md:col-span-7">
             <p className="eyebrow text-fog">№ 01 · Om banen</p>
             {c.text ? (
-              <p className="font-display mt-6 text-3xl leading-[1.25] text-bone md:text-[2.6rem]">
-                <span className="float-left mr-3 mt-1 text-7xl leading-[0.8] text-brass md:text-8xl">{c.text[0]}</span>
-                {c.text.slice(1)}
-              </p>
+              <p className="font-display mt-6 text-3xl leading-[1.2] text-bone md:text-[2.5rem]">{c.text}</p>
             ) : (
               <div className="mt-6">
                 <p className="font-display text-3xl leading-tight text-bone/80 md:text-4xl">
@@ -115,7 +112,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
             {(c.website || c.phone) && (
               <div className="mt-10 flex flex-wrap gap-8">
                 {c.website && (
-                  <a href={c.website} target="_blank" rel="noopener noreferrer" className="eyebrow border-b border-brass pb-1 text-brass">
+                  <a href={c.website} target="_blank" rel="noopener noreferrer" className="eyebrow border-b border-bone/40 pb-1 text-fog">
                     Klubbens nettside ↗
                   </a>
                 )}
@@ -162,7 +159,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
             </Reveal>
             <ul className="eyebrow mt-4 flex flex-wrap gap-6 text-fog">
               <Legend color="var(--color-moss)" label="Fairway" />
-              <Legend color="var(--color-brass-light)" label="Green" />
+              <Legend color="var(--color-sage)" label="Green" />
               <Legend color="color-mix(in oklab, var(--color-bone) 55%, transparent)" label="Bunker" />
               <Legend color="var(--color-loch)" label="Vann" />
               <li className="flex items-center gap-2"><span className="w-6 border-t border-dashed border-bone/60" />Spillelinje</li>
@@ -187,7 +184,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
             {nearby.map(({ course, km }) => (
               <li key={course.slug}>
                 <CourseCard course={course} geometry={getCardGeometry(course.slug)} />
-                <p className="eyebrow tnum mt-3 text-brass">{Math.round(km)} km unna</p>
+                <p className="eyebrow tnum mt-3 text-fog">{Math.round(km)} km unna</p>
               </li>
             ))}
           </ul>

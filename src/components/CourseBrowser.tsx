@@ -66,7 +66,7 @@ export function CourseBrowser({ courses, geometries }: { courses: Course[]; geom
   }, [courses, s]);
 
   const chip = (active: boolean) =>
-    `eyebrow whitespace-nowrap border px-3 py-2 transition-colors ${active ? "border-brass text-brass" : "hairline text-bone/60 hover:text-bone"}`;
+    `eyebrow whitespace-nowrap border px-3 py-2 transition-colors ${active ? "border-bone/40 text-fog" : "hairline text-bone/60 hover:text-bone"}`;
 
   return (
     <div>
@@ -78,7 +78,7 @@ export function CourseBrowser({ courses, geometries }: { courses: Course[]; geom
               value={s.q}
               onChange={(e) => set("q", e.target.value)}
               placeholder="Bane, kommune eller fylke"
-              className="font-display w-full max-w-md border-b border-bone/20 bg-transparent py-1 text-xl text-bone placeholder:text-bone/30 focus:border-brass focus:outline-none"
+              className="font-display w-full max-w-md border-b border-bone/20 bg-transparent py-1 text-xl text-bone placeholder:text-bone/30 focus:border-bone/40 focus:outline-none"
             />
           </label>
           <div className="flex items-center gap-3 overflow-x-auto pb-1 lg:pb-0">
@@ -123,7 +123,7 @@ export function CourseBrowser({ courses, geometries }: { courses: Course[]; geom
       {list.length === 0 && (
         <div className="py-24 text-center">
           <p className="font-display text-3xl text-bone">Ingen baner matcher.</p>
-          <button onClick={() => setS(DEFAULT)} className="eyebrow mt-6 text-brass">Nullstill filter</button>
+          <button onClick={() => setS(DEFAULT)} className="eyebrow mt-6 text-fog">Nullstill filter</button>
         </div>
       )}
 
@@ -154,7 +154,7 @@ export function CourseBrowser({ courses, geometries }: { courses: Course[]; geom
               {list.map((c) => (
                 <tr key={c.slug} className="hairline group border-b">
                   <td className="py-4 pr-4">
-                    <Link href={`/baner/${c.slug}`} className="font-display text-lg text-bone group-hover:text-brass-light">{c.name}</Link>
+                    <Link href={`/baner/${c.slug}`} className="font-display text-lg text-bone group-hover:text-bone/60">{c.name}</Link>
                   </td>
                   <td className="py-4 pr-4 text-bone/60">{placeLabel(c, ", ")}</td>
                   <td className="py-4 pr-4 text-bone/60">{c.type ? TYPE_LABEL[c.type] : "—"}</td>
@@ -162,7 +162,7 @@ export function CourseBrowser({ courses, geometries }: { courses: Course[]; geom
                   <td className="py-4 pr-4 text-right">{fmtNum(c.par)}</td>
                   <td className="py-4 pr-4 text-right">{c.lengthMeters ? `${fmtNum(c.lengthMeters)} m` : "—"}</td>
                   <td className="py-4 pr-4 text-right">{fmtRating(c.difficultyIndex)}</td>
-                  <td className="font-display py-4 text-right text-lg text-brass-light">{fmtRating(c.ratings?.overall)}</td>
+                  <td className="font-display py-4 text-right text-lg text-bone">{fmtRating(c.ratings?.overall)}</td>
                 </tr>
               ))}
             </tbody>

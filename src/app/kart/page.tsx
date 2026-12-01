@@ -10,13 +10,13 @@ export default function KartPage() {
     <section className="relative">
       <CourseMap courses={courses} className="h-[100svh]" />
       <div className="pointer-events-none absolute left-6 top-24 md:left-10 md:top-32">
-        <p className="eyebrow text-brass">Kart</p>
+        <p className="eyebrow text-fog">Kart</p>
         <h1 className="font-display mt-3 text-5xl leading-none text-bone md:text-7xl">
           {courses.length} baner
         </h1>
         <p className="eyebrow mt-4 flex items-center gap-4 text-fog">
-          <span className="flex items-center gap-2"><span className="h-2 w-2 rounded-full bg-brass-light" />Vurdert</span>
-          <span className="flex items-center gap-2"><span className="h-1.5 w-1.5 rounded-full bg-brass" />Kartlagt</span>
+          <span className="flex items-center gap-2"><span className="h-2 w-2 rounded-full bg-bone" />Vurdert</span>
+          <span className="flex items-center gap-2"><span className="h-1.5 w-1.5 rounded-full bg-bone" />Kartlagt</span>
         </p>
       </div>
     </section>

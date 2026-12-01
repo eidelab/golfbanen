@@ -10,6 +10,7 @@
     "postinstall": "node -e \"require('fs').mkdirSync('public/vendor',{recursive:true});require('fs').copyFileSync('node_modules/maplibre-gl/dist/maplibre-gl-worker.mjs','public/vendor/maplibre-gl-worker.mjs')\""
   },
   "dependencies": {
+    "geist": "^1.9.2",
     "maplibre-gl": "^6.20.0",
     "next": "^16.4.6",
     "react": "^19.3.1",

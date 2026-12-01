@@ -8,14 +8,14 @@ export function CourseCard({ course, geometry, index }: { course: Course; geomet
   const place = placeLabel(course, " · ");
   return (
     <Link href={`/baner/${course.slug}`} className="group block">
-      <div className="hairline relative aspect-[4/5] overflow-hidden border transition-colors duration-700 group-hover:border-brass/60">
+      <div className="hairline relative aspect-[4/5] overflow-hidden border transition-colors duration-700 group-hover:border-bone/40">
         <div className="absolute inset-0 transition-transform duration-[1.6s] ease-[var(--ease-slow)] group-hover:scale-[1.04]">
           <CourseMedia course={course} geometry={geometry} />
         </div>
         {course.media.source !== "placeholder" && (
           <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-ink/60 via-transparent to-ink/60" />
         )}
-        {index != null && <span className="eyebrow tnum absolute left-4 top-4 text-brass">{String(index).padStart(2, "0")}</span>}
+        {index != null && <span className="eyebrow tnum absolute left-4 top-4 text-fog">{String(index).padStart(2, "0")}</span>}
         {course.ratings && (
           <span className="font-display tnum absolute right-4 top-3 text-2xl text-bone">{fmtRating(course.ratings.overall)}</span>
         )}
@@ -23,7 +23,7 @@ export function CourseCard({ course, geometry, index }: { course: Course; geomet
       </div>
       <div className="pt-4">
         <p className="eyebrow truncate text-fog">{place || "Norge"}</p>
-        <h3 className="font-display mt-2 text-2xl leading-tight text-bone transition-colors group-hover:text-brass-light">{course.name}</h3>
+        <h3 className="font-display mt-2 text-2xl leading-tight text-bone transition-colors group-hover:text-bone/60">{course.name}</h3>
         <dl className="tnum mt-3 flex gap-5 text-xs text-bone/60">
           <div className="flex gap-1.5">
             <dt>Hull</dt>

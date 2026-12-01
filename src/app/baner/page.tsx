@@ -13,7 +13,7 @@ export default function BanerPage() {
   const geometries = Object.fromEntries(courses.map((c) => [c.slug, getCardGeometry(c.slug)]));
   return (
     <div className="mx-auto max-w-[1440px] px-6 pt-32 md:px-10 md:pt-44">
-      <p className="eyebrow text-brass">Register</p>
+      <p className="eyebrow text-fog">Register</p>
       <h1 className="font-display mt-4 text-6xl leading-[0.95] text-bone md:text-8xl">Alle baner</h1>
       <p className="mt-6 max-w-xl text-bone/60">
         {courses.length} golfanlegg fra Østfold til Finnmark. Hver bane er tegnet fra kartdata; de mest kjente er vurdert av redaksjonen.

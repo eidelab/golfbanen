@@ -19,7 +19,7 @@ export function RatingScale({ value, label, size = "md", muted }: Props) {
         {segs.map((f, i) => (
           <span key={i} className="relative flex-1 bg-bone/10">
             <span
-              className={`absolute inset-y-0 left-0 ${muted ? "bg-fog" : "bg-brass"}`}
+              className={`absolute inset-y-0 left-0 ${muted ? "bg-fog" : "bg-bone"}`}
               style={{ width: `${f * 100}%` }}
             />
           </span>

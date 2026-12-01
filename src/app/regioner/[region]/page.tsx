@@ -25,7 +25,7 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
   const lng = courses.reduce((s, c) => s + c.lng, 0) / courses.length;
   return (
     <div className="mx-auto max-w-[1440px] px-6 pt-32 md:px-10 md:pt-44">
-      <p className="eyebrow text-brass">{county.landsdel}</p>
+      <p className="eyebrow text-fog">{county.landsdel}</p>
       <h1 className="font-display mt-4 text-6xl leading-[0.95] text-bone md:text-8xl">{county.name}</h1>
       <p className="eyebrow tnum mt-6 text-fog">{courses.length} baner</p>
       <div className="hairline mt-14 border">

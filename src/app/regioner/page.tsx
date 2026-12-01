@@ -12,7 +12,7 @@ export default function RegionerPage() {
   }));
   return (
     <div className="mx-auto max-w-[1440px] px-6 pt-32 md:px-10 md:pt-44">
-      <p className="eyebrow text-brass">Regioner</p>
+      <p className="eyebrow text-fog">Regioner</p>
       <h1 className="font-display mt-4 text-6xl leading-[0.95] text-bone md:text-8xl">Etter fylke</h1>
       <div className="mt-20 flex flex-col gap-20">
         {groups.map((g) => (
@@ -22,7 +22,7 @@ export default function RegionerPage() {
               {g.counties.map((c) => (
                 <li key={c.slug} className="hairline border-b first:-mt-6">
                   <Link href={`/regioner/${c.slug}`} className="group flex items-baseline justify-between py-6">
-                    <span className="font-display text-4xl text-bone transition-all duration-500 group-hover:translate-x-3 group-hover:text-brass-light md:text-6xl">{c.name}</span>
+                    <span className="font-display text-4xl text-bone transition-all duration-500 group-hover:translate-x-3 group-hover:text-bone/60 md:text-6xl">{c.name}</span>
                     <span className="eyebrow tnum text-fog">{c.count} baner</span>
                   </Link>
                 </li>

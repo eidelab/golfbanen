@@ -33,7 +33,7 @@ export function CoursePlan({ geometry: g, variant = "card", animate = false, cla
             d={d}
             className="plan-outline"
             pathLength={1}
-            stroke="var(--color-brass)"
+            stroke="var(--color-fog)"
             strokeOpacity={0.8}
             strokeWidth={hero ? 1.6 : 2.4}
             fill="var(--color-forest)"
@@ -53,7 +53,7 @@ export function CoursePlan({ geometry: g, variant = "card", animate = false, cla
           <path key={`b${i}`} d={d} fill="var(--color-bone)" fillOpacity={0.55} />
         ))}
         {g.greens.map((d, i) => (
-          <path key={`g${i}`} d={d} fill="var(--color-brass-light)" fillOpacity={0.85} />
+          <path key={`g${i}`} d={d} fill="var(--color-sage)" fillOpacity={0.85} />
         ))}
         {hero &&
           g.holes.map((d, i) => (
@@ -81,7 +81,7 @@ export function ContourField({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" className={className} aria-hidden>
       {lines.map((d, i) => (
-        <path key={i} d={d} fill="none" stroke="var(--color-brass)" strokeOpacity={0.14 + (i % 4) * 0.04} strokeWidth={1} />
+        <path key={i} d={d} fill="none" stroke="var(--color-fog)" strokeOpacity={0.14 + (i % 4) * 0.04} strokeWidth={1} />
       ))}
     </svg>
   );

@@ -6,7 +6,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-[1440px] grid-cols-12 gap-6 px-6 py-16 md:px-10">
         <div className="col-span-12 md:col-span-5">
           <p className="font-display text-4xl text-bone md:text-5xl">
-            Golfbanen<span className="text-brass">.no</span>
+            Golfbanen<span className="text-fog">.no</span>
           </p>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-bone/60">
             En uavhengig, redaksjonell oversikt over golfbanene i Norge — fra parkbanene rundt Oslo til links under midnattssolen.

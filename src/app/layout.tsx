@@ -1,26 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import localFont from "next/font/local";
+import { GeistSans } from "geist/font/sans";
+import { GeistMono } from "geist/font/mono";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import "./globals.css";
 
-const zodiak = localFont({
-  src: [
-    { path: "../fonts/Zodiak-Variable.woff2", style: "normal", weight: "100 900" },
-    { path: "../fonts/Zodiak-VariableItalic.woff2", style: "italic", weight: "100 900" },
-  ],
-  variable: "--font-zodiak",
-  display: "swap",
-});
-
-const switzer = localFont({
-  src: [
-    { path: "../fonts/Switzer-Variable.woff2", style: "normal", weight: "100 900" },
-    { path: "../fonts/Switzer-VariableItalic.woff2", style: "italic", weight: "100 900" },
-  ],
-  variable: "--font-switzer",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://golfbanen.no"),
@@ -34,7 +18,7 @@ export const viewport: Viewport = { themeColor: "#0e1411" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="nb" className={`${zodiak.variable} ${switzer.variable}`}>
+    <html lang="nb" className={`${GeistSans.variable} ${GeistMono.variable}`}>
       <body>
         <a href="#innhold" className="eyebrow sr-only z-[60] bg-bone px-4 py-3 text-ink focus:not-sr-only focus:fixed focus:left-4 focus:top-4">
           Hopp til innhold

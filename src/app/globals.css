@@ -7,13 +7,13 @@
   --color-fern: #4a5d4c;
   --color-bone: #eee8dc;
   --color-paper: #f6f2ea;
-  --color-brass: #b89a5e;
-  --color-brass-light: #d4bc8a;
+  --color-sage: #a9bb94;
   --color-fog: #8c9389;
   --color-loch: #22343a;
 
-  --font-display: var(--font-zodiak), "Times New Roman", serif;
-  --font-sans: var(--font-switzer), "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-geist-sans), "Helvetica Neue", Arial, sans-serif;
+  --font-sans: var(--font-geist-sans), "Helvetica Neue", Arial, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, Menlo, monospace;
 
   --ease-slow: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -28,31 +28,30 @@
   }
   body {
     font-family: var(--font-sans);
-    font-feature-settings: "ss01", "tnum" 0;
+    font-feature-settings: "ss01";
     min-height: 100dvh;
   }
   ::selection {
-    background: var(--color-brass);
+    background: var(--color-bone);
     color: var(--color-ink);
   }
   :focus-visible {
-    outline: 1px solid var(--color-brass);
+    outline: 1px solid var(--color-bone);
     outline-offset: 3px;
   }
 }
 
 @utility font-display {
   font-family: var(--font-display);
-  font-feature-settings: "liga", "dlig";
-  letter-spacing: -0.02em;
+  font-weight: 600;
+  letter-spacing: -0.04em;
 }
 
 @utility eyebrow {
-  font-family: var(--font-sans);
-  font-size: 0.6875rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
   font-weight: 500;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
 }
 
 @utility tnum {

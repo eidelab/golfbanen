@@ -27,21 +27,21 @@ export function Header() {
     >
       <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between px-6 md:h-20 md:px-10">
         <Link href="/" className="font-display text-xl tracking-tight text-bone md:text-2xl" aria-label="Golfbanen.no – forsiden">
-          Golfbanen<span className="text-brass">.no</span>
+          Golfbanen<span className="text-fog">.no</span>
         </Link>
         <nav className="hidden items-center gap-10 md:flex" aria-label="Hovedmeny">
           {NAV.map((n) => (
             <Link
               key={n.href}
               href={n.href}
-              className={`eyebrow transition-colors hover:text-bone ${path.startsWith(n.href) ? "text-brass" : "text-bone/65"}`}
+              className={`text-sm font-medium transition-colors hover:text-bone ${path.startsWith(n.href) ? "text-fog" : "text-bone/65"}`}
             >
               {n.label}
             </Link>
           ))}
         </nav>
         <button
-          className="eyebrow text-bone md:hidden"
+          className="text-sm font-medium text-bone md:hidden"
           onClick={() => setOpen((o) => !o)}
           aria-expanded={open}
           aria-controls="mobilmeny"
