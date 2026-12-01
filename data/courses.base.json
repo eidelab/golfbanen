@@ -1,0 +1,2549 @@
+[
+ {
+  "slug": "arendal-omegn-golfklubb",
+  "name": "Arendal & Omegn Golfklubb",
+  "lat": 58.62056,
+  "lng": 8.83872,
+  "areaHa": 35.9,
+  "website": "https://arendalgk.no/",
+  "phone": "+4737 19 90 30",
+  "osm": [
+   "relation/4792905"
+  ],
+  "mapped": {
+   "holes": 15,
+   "par": null,
+   "lengthMeters": 4660,
+   "bunkers": 18,
+   "water": 0,
+   "greens": 10
+  }
+ },
+ {
+  "slug": "asker-golfklubb",
+  "name": "Asker Golfklubb",
+  "lat": 59.83545,
+  "lng": 10.3961,
+  "areaHa": 32.5,
+  "website": "https://askergolf.no/",
+  "phone": null,
+  "osm": [
+   "relation/1430331"
+  ],
+  "mapped": {
+   "holes": 16,
+   "par": 62,
+   "lengthMeters": 4300,
+   "bunkers": 30,
+   "water": 4,
+   "greens": 17
+  }
+ },
+ {
+  "slug": "askim-golfklubb",
+  "name": "Askim Golfklubb",
+  "lat": 59.59737,
+  "lng": 11.17135,
+  "areaHa": 25.4,
+  "website": "https://askimgk.no/",
+  "phone": null,
+  "osm": [
+   "relation/3726568"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 14,
+   "water": 0,
+   "greens": 8
+  }
+ },
+ {
+  "slug": "atlungstad-golf",
+  "name": "Atlungstad Golf",
+  "lat": 60.755,
+  "lng": 11.08757,
+  "areaHa": 60.3,
+  "website": "https://atlungstadgolf.no",
+  "phone": null,
+  "osm": [
+   "relation/17272802"
+  ],
+  "mapped": {
+   "holes": 18,
+   "par": 72,
+   "lengthMeters": 6400,
+   "bunkers": 65,
+   "water": 3,
+   "greens": 19
+  }
+ },
+ {
+  "slug": "aurskog-golfpark",
+  "name": "Aurskog Golfpark",
+  "lat": 59.93991,
+  "lng": 11.42692,
+  "areaHa": 40.9,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/16325738"
+  ],
+  "mapped": {
+   "holes": 17,
+   "par": 68,
+   "lengthMeters": 4850,
+   "bunkers": 32,
+   "water": 6,
+   "greens": 19
+  }
+ },
+ {
+  "slug": "austratt-golfklubb",
+  "name": "Austrått Golfklubb",
+  "lat": 63.70298,
+  "lng": 9.73633,
+  "areaHa": 18.5,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/6214616"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "ballerud-golfbane",
+  "name": "Ballerud Golfbane",
+  "lat": 59.90734,
+  "lng": 10.58156,
+  "areaHa": 12.0,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "way/117203982"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 10,
+   "water": 0,
+   "greens": 9
+  }
+ },
+ {
+  "slug": "bamble-golfpark",
+  "name": "Bamble Golfpark",
+  "lat": 58.95561,
+  "lng": 9.59672,
+  "areaHa": 11.8,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/15849540"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "banak-links-golfpark",
+  "name": "Banak Links Golfpark",
+  "lat": 70.07152,
+  "lng": 24.98729,
+  "areaHa": 35.9,
+  "website": "https://www.northcape-golfclub.no/",
+  "phone": null,
+  "osm": [
+   "way/625176651"
+  ],
+  "mapped": {
+   "holes": 9,
+   "par": 36,
+   "lengthMeters": 1470,
+   "bunkers": 37,
+   "water": 0,
+   "greens": 10
+  }
+ },
+ {
+  "slug": "bentsrod",
+  "name": "Bentsrød",
+  "lat": 59.029,
+  "lng": 10.00816,
+  "areaHa": 63.5,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/10082336"
+  ],
+  "mapped": {
+   "holes": 18,
+   "par": 72,
+   "lengthMeters": 5980,
+   "bunkers": 72,
+   "water": 0,
+   "greens": 27
+  }
+ },
+ {
+  "slug": "bergen-golfklubb",
+  "name": "Bergen Golfklubb",
+  "lat": 60.44777,
+  "lng": 5.31468,
+  "areaHa": 8.7,
+  "website": "https://www.bgk.no/",
+  "phone": null,
+  "osm": [
+   "relation/3589335"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 8,
+   "water": 0,
+   "greens": 9
+  }
+ },
+ {
+  "slug": "bjavann",
+  "name": "Bjåvann",
+  "lat": 58.24534,
+  "lng": 8.04965,
+  "areaHa": 53.5,
+  "website": "https://bjaavanngk.no/",
+  "phone": null,
+  "osm": [
+   "relation/16383548"
+  ],
+  "mapped": {
+   "holes": 15,
+   "par": 59,
+   "lengthMeters": 5100,
+   "bunkers": 43,
+   "water": 0,
+   "greens": 19
+  }
+ },
+ {
+  "slug": "bjornefjorden-golfklubb",
+  "name": "Bjørnefjorden Golfklubb",
+  "lat": 60.19165,
+  "lng": 5.47809,
+  "areaHa": 15.3,
+  "website": "https://www.bjgk.no/",
+  "phone": "+47 56 30 70 88;+47 95 94 93 75",
+  "osm": [
+   "relation/5240787"
+  ],
+  "mapped": {
+   "holes": 8,
+   "par": 30,
+   "lengthMeters": 1890,
+   "bunkers": 11,
+   "water": 5,
+   "greens": 14
+  }
+ },
+ {
+  "slug": "bleik-golfstrombane",
+  "name": "Bleik Golfstrømbane",
+  "lat": 69.28198,
+  "lng": 15.97927,
+  "areaHa": 38.5,
+  "website": null,
+  "phone": "+47 97 43 03 12",
+  "osm": [
+   "relation/7924977"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 2
+  }
+ },
+ {
+  "slug": "bodo-golfpark",
+  "name": "Bodø Golfpark",
+  "lat": 67.34303,
+  "lng": 14.53554,
+  "areaHa": 31.2,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/12457735"
+  ],
+  "mapped": {
+   "holes": 15,
+   "par": 59,
+   "lengthMeters": 4220,
+   "bunkers": 45,
+   "water": 5,
+   "greens": 18
+  }
+ },
+ {
+  "slug": "borre-golfbane",
+  "name": "Borre Golfbane",
+  "lat": 59.40025,
+  "lng": 10.45001,
+  "areaHa": 106.8,
+  "website": "https://borregb.no/",
+  "phone": null,
+  "osm": [
+   "way/228392326",
+   "way/1544216705"
+  ],
+  "mapped": {
+   "holes": 18,
+   "par": 73,
+   "lengthMeters": 5980,
+   "bunkers": 51,
+   "water": 0,
+   "greens": 18
+  }
+ },
+ {
+  "slug": "borregaard-golfbane",
+  "name": "Borregaard Golfbane",
+  "lat": 59.29684,
+  "lng": 11.13446,
+  "areaHa": 14.8,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "way/76856473"
+  ],
+  "mapped": {
+   "holes": 8,
+   "par": null,
+   "lengthMeters": 2050,
+   "bunkers": 14,
+   "water": 0,
+   "greens": 12
+  }
+ },
+ {
+  "slug": "byneset-golfklubb",
+  "name": "Byneset Golfklubb",
+  "lat": 63.35629,
+  "lng": 10.14985,
+  "areaHa": 88.4,
+  "website": "https://www.bynesetgolf.no/",
+  "phone": null,
+  "osm": [
+   "relation/1469277"
+  ],
+  "mapped": {
+   "holes": 17,
+   "par": 69,
+   "lengthMeters": 5890,
+   "bunkers": 64,
+   "water": 0,
+   "greens": 30
+  }
+ },
+ {
+  "slug": "baerum-golfklubb",
+  "name": "Bærum Golfklubb",
+  "lat": 59.96091,
+  "lng": 10.49329,
+  "areaHa": 48.6,
+  "website": "https://bmgk.no/",
+  "phone": null,
+  "osm": [
+   "relation/1335875"
+  ],
+  "mapped": {
+   "holes": 18,
+   "par": 71,
+   "lengthMeters": 5270,
+   "bunkers": 23,
+   "water": 1,
+   "greens": 18
+  }
+ },
+ {
+  "slug": "dalane-golfklubb",
+  "name": "Dalane Golfklubb",
+  "lat": 58.32814,
+  "lng": 6.28961,
+  "areaHa": 3.3,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/7305470",
+   "relation/7305475"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "drammen-golfklubb",
+  "name": "Drammen Golfklubb",
+  "lat": 59.6729,
+  "lng": 10.2192,
+  "areaHa": 59.7,
+  "website": "https://drammengk.no/",
+  "phone": null,
+  "osm": [
+   "way/50826134"
+  ],
+  "mapped": {
+   "holes": 17,
+   "par": null,
+   "lengthMeters": 5270,
+   "bunkers": 44,
+   "water": 4,
+   "greens": 18
+  }
+ },
+ {
+  "slug": "drobak-golfklubb",
+  "name": "Drøbak Golfklubb",
+  "lat": 59.67551,
+  "lng": 10.65036,
+  "areaHa": 46.7,
+  "website": "https://drobakgolf.no/",
+  "phone": null,
+  "osm": [
+   "way/54832499"
+  ],
+  "mapped": {
+   "holes": 18,
+   "par": null,
+   "lengthMeters": 5100,
+   "bunkers": 44,
+   "water": 10,
+   "greens": 20
+  }
+ },
+ {
+  "slug": "egersund-golfklubb",
+  "name": "Egersund Golfklubb",
+  "lat": 58.48579,
+  "lng": 5.91953,
+  "areaHa": 12.3,
+  "website": "https://egersund-golfklubb.no/",
+  "phone": null,
+  "osm": [
+   "relation/7287770"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "eiker-golfklubb",
+  "name": "Eiker Golfklubb",
+  "lat": 59.7371,
+  "lng": 10.0054,
+  "areaHa": 17.5,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/7358868"
+  ],
+  "mapped": {
+   "holes": 6,
+   "par": 22,
+   "lengthMeters": 1460,
+   "bunkers": 11,
+   "water": 4,
+   "greens": 11
+  }
+ },
+ {
+  "slug": "ekholt-golfpark",
+  "name": "Ekholt Golfpark",
+  "lat": 59.4075,
+  "lng": 10.68293,
+  "areaHa": 6.0,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "way/158668988"
+  ],
+  "mapped": {
+   "holes": 10,
+   "par": null,
+   "lengthMeters": 1740,
+   "bunkers": 8,
+   "water": 0,
+   "greens": 7
+  }
+ },
+ {
+  "slug": "elverum-golf",
+  "name": "Elverum Golf",
+  "lat": 60.87256,
+  "lng": 11.67105,
+  "areaHa": 48.3,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "way/362868852"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "evje-golfpark",
+  "name": "Evje Golfpark",
+  "lat": 59.36723,
+  "lng": 10.67788,
+  "areaHa": 62.7,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/11053160"
+  ],
+  "mapped": {
+   "holes": 18,
+   "par": 72,
+   "lengthMeters": 5810,
+   "bunkers": 70,
+   "water": 5,
+   "greens": 19
+  }
+ },
+ {
+  "slug": "fana-golfklubb",
+  "name": "Fana Golfklubb",
+  "lat": 60.29265,
+  "lng": 5.30146,
+  "areaHa": 36.9,
+  "website": "https://www.fanagolf.no/",
+  "phone": "+47 942 31 000",
+  "osm": [
+   "relation/4828416"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 24,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "fet-golfklubb",
+  "name": "Fet Golfklubb",
+  "lat": 59.91693,
+  "lng": 11.17444,
+  "areaHa": 10.7,
+  "website": "https://www.fetgk.no/",
+  "phone": null,
+  "osm": [
+   "relation/16709134"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "fredriksten-golfpark",
+  "name": "Fredriksten Golfpark",
+  "lat": 59.11328,
+  "lng": 11.4098,
+  "areaHa": 28.9,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/3589348"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 15,
+   "water": 6,
+   "greens": 10
+  }
+ },
+ {
+  "slug": "gamle-fredrikstad-golfklubb",
+  "name": "Gamle Fredrikstad Golfklubb",
+  "lat": 59.20272,
+  "lng": 10.9789,
+  "areaHa": 58.7,
+  "website": "https://gfgk.no/",
+  "phone": null,
+  "osm": [
+   "relation/3590840"
+  ],
+  "mapped": {
+   "holes": 18,
+   "par": 72,
+   "lengthMeters": 6210,
+   "bunkers": 45,
+   "water": 14,
+   "greens": 20
+  }
+ },
+ {
+  "slug": "gjerdrum-golfklubb",
+  "name": "Gjerdrum Golfklubb",
+  "lat": 60.06428,
+  "lng": 11.02981,
+  "areaHa": 23.5,
+  "website": "https://gjerdrumgolfklubb.no/",
+  "phone": null,
+  "osm": [
+   "relation/16704877"
+  ],
+  "mapped": {
+   "holes": 7,
+   "par": 27,
+   "lengthMeters": 2070,
+   "bunkers": 24,
+   "water": 1,
+   "greens": 7
+  }
+ },
+ {
+  "slug": "gjersjoen-golfbane",
+  "name": "Gjersjøen Golfbane",
+  "lat": 59.77211,
+  "lng": 10.77756,
+  "areaHa": 17.7,
+  "website": "https://gjersjoengolf.no/",
+  "phone": null,
+  "osm": [
+   "relation/6147844"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "grimstad-golfbane",
+  "name": "Grimstad Golfbane",
+  "lat": 58.35844,
+  "lng": 8.63635,
+  "areaHa": 21.0,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/15814208"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "grini-golfklubb",
+  "name": "Grini Golfklubb",
+  "lat": 59.95264,
+  "lng": 10.62165,
+  "areaHa": 24.6,
+  "website": "https://grinigolfklubb.no/",
+  "phone": null,
+  "osm": [
+   "way/40096576"
+  ],
+  "mapped": {
+   "holes": 9,
+   "par": 35,
+   "lengthMeters": 2590,
+   "bunkers": 36,
+   "water": 2,
+   "greens": 12
+  }
+ },
+ {
+  "slug": "groruddalen-golfklubb",
+  "name": "Groruddalen Golfklubb",
+  "lat": 59.97006,
+  "lng": 10.91687,
+  "areaHa": 12.0,
+  "website": "https://grorudgk.no/",
+  "phone": null,
+  "osm": [
+   "way/28306937"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "gronmo-golfklubb",
+  "name": "Grønmo Golfklubb",
+  "lat": 59.84576,
+  "lng": 10.8526,
+  "areaHa": 29.7,
+  "website": "https://www.gronmogk.no/",
+  "phone": null,
+  "osm": [
+   "relation/2193717"
+  ],
+  "mapped": {
+   "holes": 7,
+   "par": 28,
+   "lengthMeters": 2230,
+   "bunkers": 44,
+   "water": 0,
+   "greens": 10
+  }
+ },
+ {
+  "slug": "hafjell-golf",
+  "name": "Hafjell Golf",
+  "lat": 61.24636,
+  "lng": 10.45618,
+  "areaHa": 17.2,
+  "website": "https://hafjellgolf.no/",
+  "phone": "+47 61 27 55 80",
+  "osm": [
+   "way/263338237"
+  ],
+  "mapped": {
+   "holes": 18,
+   "par": null,
+   "lengthMeters": 4270,
+   "bunkers": 25,
+   "water": 6,
+   "greens": 28
+  }
+ },
+ {
+  "slug": "haga-golfklubb",
+  "name": "Haga Golfklubb",
+  "lat": 59.94338,
+  "lng": 10.57605,
+  "areaHa": 89.9,
+  "website": "https://www.hagagolf.no/",
+  "phone": null,
+  "osm": [
+   "relation/2929799"
+  ],
+  "mapped": {
+   "holes": 32,
+   "par": null,
+   "lengthMeters": 9190,
+   "bunkers": 97,
+   "water": 3,
+   "greens": 39
+  }
+ },
+ {
+  "slug": "hakadal-golfklubb",
+  "name": "Hakadal Golfklubb",
+  "lat": 60.13362,
+  "lng": 10.82919,
+  "areaHa": 60.1,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "way/83803298"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 1,
+   "water": 0,
+   "greens": 1
+  }
+ },
+ {
+  "slug": "hardanger-golfklubb",
+  "name": "Hardanger Golfklubb",
+  "lat": 60.37575,
+  "lng": 6.17922,
+  "areaHa": 11.8,
+  "website": "https://hardangergolfklubb.no",
+  "phone": "+4799384085",
+  "osm": [
+   "relation/5207022"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "hardangervidda-golfpark",
+  "name": "Hardangervidda Golfpark",
+  "lat": 60.40802,
+  "lng": 7.28506,
+  "areaHa": 8.4,
+  "website": "http://tomkarstengaren.no/hardangervidda-golfpark/",
+  "phone": "+47 975 31 088",
+  "osm": [
+   "relation/5314321"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "hareid-golfbane",
+  "name": "Hareid Golfbane",
+  "lat": 62.3529,
+  "lng": 5.95974,
+  "areaHa": 35.3,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/6165591"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "harstad-golfklubb",
+  "name": "Harstad Golfklubb",
+  "lat": 68.83565,
+  "lng": 16.48717,
+  "areaHa": 17.2,
+  "website": "https://www.harstadgolfklubb.no/",
+  "phone": null,
+  "osm": [
+   "relation/17085181"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 8,
+   "water": 0,
+   "greens": 10
+  }
+ },
+ {
+  "slug": "hasvik-golfklubb",
+  "name": "Hasvik Golfklubb",
+  "lat": 70.48765,
+  "lng": 22.14141,
+  "areaHa": 1.8,
+  "website": null,
+  "phone": "+47 908 00 102",
+  "osm": [
+   "way/1087449459"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "haugaland-golfbane-sveio",
+  "name": "Haugaland Golfbane Sveio",
+  "lat": 59.55992,
+  "lng": 5.37056,
+  "areaHa": 34.4,
+  "website": "http://www.haugalandgolf.no/",
+  "phone": "+47 53 74 20 20",
+  "osm": [
+   "relation/5162616"
+  ],
+  "mapped": {
+   "holes": 14,
+   "par": 57,
+   "lengthMeters": 4450,
+   "bunkers": 24,
+   "water": 10,
+   "greens": 17
+  }
+ },
+ {
+  "slug": "hauger-golfklubb",
+  "name": "Hauger Golfklubb",
+  "lat": 60.001,
+  "lng": 10.981,
+  "areaHa": 66.4,
+  "website": "https://hauger-golfklubb.no/",
+  "phone": null,
+  "osm": [
+   "way/91214325"
+  ],
+  "mapped": {
+   "holes": 18,
+   "par": 72,
+   "lengthMeters": 5910,
+   "bunkers": 61,
+   "water": 5,
+   "greens": 17
+  }
+ },
+ {
+  "slug": "herdla-golfklubb",
+  "name": "Herdla Golfklubb",
+  "lat": 60.56747,
+  "lng": 4.95141,
+  "areaHa": 15.1,
+  "website": "https://herdlagolfklubb.no/",
+  "phone": null,
+  "osm": [
+   "relation/5906963"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "hevingen-golfbane",
+  "name": "Hevingen Golfbane",
+  "lat": 59.27323,
+  "lng": 11.20089,
+  "areaHa": 44.9,
+  "website": "https://www.skjeberggk.no/",
+  "phone": null,
+  "osm": [
+   "way/1386539572"
+  ],
+  "mapped": {
+   "holes": 18,
+   "par": null,
+   "lengthMeters": 4770,
+   "bunkers": 12,
+   "water": 5,
+   "greens": 20
+  }
+ },
+ {
+  "slug": "hitra-golfklubb",
+  "name": "Hitra Golfklubb",
+  "lat": 63.50924,
+  "lng": 9.02179,
+  "areaHa": 7.8,
+  "website": null,
+  "phone": "+47 91107787",
+  "osm": [
+   "relation/5447744"
+  ],
+  "mapped": {
+   "holes": 7,
+   "par": null,
+   "lengthMeters": 960,
+   "bunkers": 7,
+   "water": 0,
+   "greens": 9
+  }
+ },
+ {
+  "slug": "hof-golfbane",
+  "name": "Hof Golfbane",
+  "lat": 59.53555,
+  "lng": 10.08537,
+  "areaHa": 15.2,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/7581311"
+  ],
+  "mapped": {
+   "holes": 9,
+   "par": 33,
+   "lengthMeters": 2040,
+   "bunkers": 23,
+   "water": 4,
+   "greens": 10
+  }
+ },
+ {
+  "slug": "holtsmark-golf",
+  "name": "Holtsmark Golf",
+  "lat": 59.86673,
+  "lng": 10.26713,
+  "areaHa": 16.3,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "way/128504443"
+  ],
+  "mapped": {
+   "holes": 7,
+   "par": 28,
+   "lengthMeters": 2450,
+   "bunkers": 17,
+   "water": 0,
+   "greens": 7
+  }
+ },
+ {
+  "slug": "hurum-golfklubb",
+  "name": "Hurum Golfklubb",
+  "lat": 59.54567,
+  "lng": 10.45534,
+  "areaHa": 17.1,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "way/303186832"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "huseby-hanko-golfklubb",
+  "name": "Huseby & Hankø Golfklubb",
+  "lat": 59.26898,
+  "lng": 10.80266,
+  "areaHa": 22.3,
+  "website": "https://hhg.no/",
+  "phone": null,
+  "osm": [
+   "way/79183081"
+  ],
+  "mapped": {
+   "holes": 9,
+   "par": 34,
+   "lengthMeters": 2190,
+   "bunkers": 14,
+   "water": 0,
+   "greens": 9
+  }
+ },
+ {
+  "slug": "imjelt-golfsenter",
+  "name": "Imjelt Golfsenter",
+  "lat": 59.69373,
+  "lng": 10.14728,
+  "areaHa": 12.8,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "way/437256155"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 11,
+   "water": 0,
+   "greens": 18
+  }
+ },
+ {
+  "slug": "jaeren-golfklubb",
+  "name": "Jæren Golfklubb",
+  "lat": 58.70101,
+  "lng": 5.689,
+  "areaHa": 24.5,
+  "website": "https://www.jgk.no/",
+  "phone": "+47 51 48 69 99",
+  "osm": [
+   "relation/3873432"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 22,
+   "water": 0,
+   "greens": 14
+  }
+ },
+ {
+  "slug": "karmoy-golfklubb",
+  "name": "Karmøy Golfklubb",
+  "lat": 59.1573,
+  "lng": 5.24787,
+  "areaHa": 7.7,
+  "website": "https://www.karmoy-golfklubb.no/",
+  "phone": "+47 416 89 114",
+  "osm": [
+   "relation/5444010"
+  ],
+  "mapped": {
+   "holes": 8,
+   "par": 29,
+   "lengthMeters": 1680,
+   "bunkers": 8,
+   "water": 0,
+   "greens": 9
+  }
+ },
+ {
+  "slug": "kjekstad-golfklubb",
+  "name": "Kjekstad Golfklubb",
+  "lat": 59.75398,
+  "lng": 10.37655,
+  "areaHa": 55.9,
+  "website": "https://kjekstad-gk.no/",
+  "phone": null,
+  "osm": [
+   "relation/3592491"
+  ],
+  "mapped": {
+   "holes": 16,
+   "par": 60,
+   "lengthMeters": 4050,
+   "bunkers": 35,
+   "water": 5,
+   "greens": 31
+  }
+ },
+ {
+  "slug": "klaebu-golfklubb",
+  "name": "Klæbu Golfklubb",
+  "lat": 63.32553,
+  "lng": 10.47642,
+  "areaHa": 22.7,
+  "website": "https://www.klabugolf.no/",
+  "phone": "+47 92 24 70 34",
+  "osm": [
+   "relation/5241546"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 15,
+   "water": 0,
+   "greens": 10
+  }
+ },
+ {
+  "slug": "kongsberg-golfbane",
+  "name": "Kongsberg Golfbane",
+  "lat": 59.61082,
+  "lng": 9.71235,
+  "areaHa": 65.3,
+  "website": "http://www.kongsberg-golfbane.no/",
+  "phone": null,
+  "osm": [
+   "relation/6417038"
+  ],
+  "mapped": {
+   "holes": 14,
+   "par": null,
+   "lengthMeters": 4100,
+   "bunkers": 74,
+   "water": 0,
+   "greens": 20
+  }
+ },
+ {
+  "slug": "kongsvinger-golfklubb",
+  "name": "Kongsvinger Golfklubb",
+  "lat": 60.13219,
+  "lng": 12.05178,
+  "areaHa": 106.9,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "way/665237131"
+  ],
+  "mapped": {
+   "holes": 18,
+   "par": 72,
+   "lengthMeters": 6190,
+   "bunkers": 66,
+   "water": 4,
+   "greens": 19
+  }
+ },
+ {
+  "slug": "kragero-golfklubb",
+  "name": "Kragerø Golfklubb",
+  "lat": 58.84346,
+  "lng": 9.39679,
+  "areaHa": 63.2,
+  "website": "https://kragk.no/",
+  "phone": null,
+  "osm": [
+   "relation/5814763"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 34,
+   "water": 4,
+   "greens": 4
+  }
+ },
+ {
+  "slug": "kristiansand-golfklubb",
+  "name": "Kristiansand Golfklubb",
+  "lat": 58.14343,
+  "lng": 8.08597,
+  "areaHa": 10.7,
+  "website": "https://www.kristiansandgk.no/",
+  "phone": null,
+  "osm": [
+   "relation/2777971"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "kristiansund-og-omegn-golfklubb",
+  "name": "Kristiansund og Omegn Golfklubb",
+  "lat": 63.11184,
+  "lng": 7.86174,
+  "areaHa": 8.9,
+  "website": "https://www.kristiansund-golfklubb.no/",
+  "phone": null,
+  "osm": [
+   "relation/5628425"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "krokhol-golfklubb",
+  "name": "Krokhol Golfklubb",
+  "lat": 59.80591,
+  "lng": 10.92667,
+  "areaHa": 24.1,
+  "website": "https://www.krokhol.no/",
+  "phone": null,
+  "osm": [
+   "relation/2183705"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 1,
+   "water": 1,
+   "greens": 2
+  }
+ },
+ {
+  "slug": "kvenvikmoen-golf",
+  "name": "Kvenvikmoen Golf",
+  "lat": 69.92078,
+  "lng": 23.08662,
+  "areaHa": 13.4,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/17120229"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "kvinnherad-golfklubb-underheim-golfbane",
+  "name": "Kvinnherad Golfklubb (Underheim Golfbane)",
+  "lat": 59.86612,
+  "lng": 5.76429,
+  "areaHa": 13.9,
+  "website": "https://www.golfen.no/no/",
+  "phone": "+47 94242677",
+  "osm": [
+   "relation/5185673"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 11,
+   "water": 3,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "langaker",
+  "name": "Langåker",
+  "lat": 58.89261,
+  "lng": 9.51978,
+  "areaHa": 4.6,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/5814901"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "lillestrom-golf-klubb",
+  "name": "Lillestrøm Golf Klubb",
+  "lat": 59.95638,
+  "lng": 11.07618,
+  "areaHa": 11.8,
+  "website": "https://lilgk.no/",
+  "phone": null,
+  "osm": [
+   "relation/16709133"
+  ],
+  "mapped": {
+   "holes": 8,
+   "par": 26,
+   "lengthMeters": 1350,
+   "bunkers": 11,
+   "water": 0,
+   "greens": 9
+  }
+ },
+ {
+  "slug": "lofoten-golf-links",
+  "name": "Lofoten Golf Links",
+  "lat": 68.34083,
+  "lng": 14.13477,
+  "areaHa": 59.2,
+  "website": "http://www.lofotengolf.no",
+  "phone": "+47 76 07 20 02",
+  "osm": [
+   "relation/5314623"
+  ],
+  "mapped": {
+   "holes": 15,
+   "par": 60,
+   "lengthMeters": 5080,
+   "bunkers": 55,
+   "water": 6,
+   "greens": 20
+  }
+ },
+ {
+  "slug": "lommedalen-golfklubb",
+  "name": "Lommedalen Golfklubb",
+  "lat": 59.96901,
+  "lng": 10.46516,
+  "areaHa": 19.5,
+  "website": "https://www.lommedalengk.no/",
+  "phone": null,
+  "osm": [
+   "relation/1336039"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "losby-golfklubb",
+  "name": "Losby Golfklubb",
+  "lat": 59.88915,
+  "lng": 10.98412,
+  "areaHa": 74.9,
+  "website": "https://losby.no/",
+  "phone": null,
+  "osm": [
+   "relation/3594920"
+  ],
+  "mapped": {
+   "holes": 18,
+   "par": 72,
+   "lengthMeters": 6390,
+   "bunkers": 79,
+   "water": 11,
+   "greens": 20
+  }
+ },
+ {
+  "slug": "meland-golf",
+  "name": "Meland Golf",
+  "lat": 60.5413,
+  "lng": 5.07648,
+  "areaHa": 37.0,
+  "website": "https://melandgolf.no",
+  "phone": null,
+  "osm": [
+   "relation/5938180"
+  ],
+  "mapped": {
+   "holes": 11,
+   "par": null,
+   "lengthMeters": 3440,
+   "bunkers": 31,
+   "water": 4,
+   "greens": 20
+  }
+ },
+ {
+  "slug": "midjo-golfbane",
+  "name": "Midjo Golfbane",
+  "lat": 64.02288,
+  "lng": 11.5256,
+  "areaHa": 14.1,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/5232421"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "miklagard-golf",
+  "name": "Miklagard Golf",
+  "lat": 60.07681,
+  "lng": 11.16607,
+  "areaHa": 74.3,
+  "website": "https://www.miklagardgolf.no/",
+  "phone": null,
+  "osm": [
+   "relation/1661896"
+  ],
+  "mapped": {
+   "holes": 16,
+   "par": 63,
+   "lengthMeters": 5190,
+   "bunkers": 57,
+   "water": 5,
+   "greens": 22
+  }
+ },
+ {
+  "slug": "moa-golfsenter",
+  "name": "Moa Golfsenter",
+  "lat": 62.46272,
+  "lng": 6.35223,
+  "areaHa": 8.5,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/6161705"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "mork-golfbane",
+  "name": "Mørk Golfbane",
+  "lat": 59.53172,
+  "lng": 11.0,
+  "areaHa": 40.0,
+  "website": "https://www.morkgolf.no/",
+  "phone": null,
+  "osm": [
+   "relation/3590849"
+  ],
+  "mapped": {
+   "holes": 13,
+   "par": null,
+   "lengthMeters": 3280,
+   "bunkers": 15,
+   "water": 2,
+   "greens": 13
+  }
+ },
+ {
+  "slug": "namsos-golfbane",
+  "name": "Namsos Golfbane",
+  "lat": 64.42751,
+  "lng": 11.49582,
+  "areaHa": 11.2,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/6381705"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 6,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "nes-golfklubb",
+  "name": "Nes Golfklubb",
+  "lat": 60.16285,
+  "lng": 11.42882,
+  "areaHa": 53.1,
+  "website": "https://nesgolf.no/",
+  "phone": null,
+  "osm": [
+   "relation/15589937"
+  ],
+  "mapped": {
+   "holes": 18,
+   "par": 72,
+   "lengthMeters": 5700,
+   "bunkers": 45,
+   "water": 4,
+   "greens": 20
+  }
+ },
+ {
+  "slug": "nesfjellet-golf",
+  "name": "Nesfjellet Golf",
+  "lat": 60.53362,
+  "lng": 9.01957,
+  "areaHa": 26.3,
+  "website": "https://www.nesfjelletgolf.no/",
+  "phone": null,
+  "osm": [
+   "relation/10819779"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "nordhaug-golfklubb",
+  "name": "Nordhaug Golfklubb",
+  "lat": 59.93812,
+  "lng": 10.57067,
+  "areaHa": 13.0,
+  "website": "https://nordhauggk.no",
+  "phone": null,
+  "osm": [
+   "way/1539657466"
+  ],
+  "mapped": {
+   "holes": 6,
+   "par": 19,
+   "lengthMeters": 720,
+   "bunkers": 13,
+   "water": 0,
+   "greens": 9
+  }
+ },
+ {
+  "slug": "norefjell-golf",
+  "name": "Norefjell Golf",
+  "lat": 60.19134,
+  "lng": 9.60367,
+  "areaHa": 36.2,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/15435926"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "norsjo-golfpark",
+  "name": "Norsjø Golfpark",
+  "lat": 59.30619,
+  "lng": 9.27054,
+  "areaHa": 41.2,
+  "website": "https://www.golfparken.no/",
+  "phone": null,
+  "osm": [
+   "relation/10518232"
+  ],
+  "mapped": {
+   "holes": 14,
+   "par": 56,
+   "lengthMeters": 4680,
+   "bunkers": 15,
+   "water": 6,
+   "greens": 15
+  }
+ },
+ {
+  "slug": "notteroy-golfklubb",
+  "name": "Nøtterøy Golfklubb",
+  "lat": 59.22295,
+  "lng": 10.39215,
+  "areaHa": 85.0,
+  "website": "https://notteroygolf.no/",
+  "phone": "+47 33 40 71 80",
+  "osm": [
+   "way/54032239"
+  ],
+  "mapped": {
+   "holes": 17,
+   "par": 68,
+   "lengthMeters": 5890,
+   "bunkers": 59,
+   "water": 0,
+   "greens": 26
+  }
+ },
+ {
+  "slug": "onsoy-golfbane",
+  "name": "Onsøy Golfbane",
+  "lat": 59.27539,
+  "lng": 10.79431,
+  "areaHa": 35.6,
+  "website": "https://www.onsoygolfklubb.no/",
+  "phone": null,
+  "osm": [
+   "relation/3589320"
+  ],
+  "mapped": {
+   "holes": 14,
+   "par": 53,
+   "lengthMeters": 4000,
+   "bunkers": 28,
+   "water": 17,
+   "greens": 21
+  }
+ },
+ {
+  "slug": "oppdal-golfbane",
+  "name": "Oppdal Golfbane",
+  "lat": 62.59331,
+  "lng": 9.70634,
+  "areaHa": 21.6,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "way/626835111"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 3,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "oppegard-golfklubb",
+  "name": "Oppegård Golfklubb",
+  "lat": 59.77886,
+  "lng": 10.81549,
+  "areaHa": 26.0,
+  "website": "https://oppegardgk.no/",
+  "phone": null,
+  "osm": [
+   "way/48289000"
+  ],
+  "mapped": {
+   "holes": 3,
+   "par": 11,
+   "lengthMeters": 710,
+   "bunkers": 8,
+   "water": 2,
+   "greens": 3
+  }
+ },
+ {
+  "slug": "oslo-golfklubb-bogstad",
+  "name": "Oslo Golfklubb Bogstad",
+  "lat": 59.96563,
+  "lng": 10.62861,
+  "areaHa": 44.0,
+  "website": "https://www.oslogk.no",
+  "phone": "+47 22 51 05 60",
+  "osm": [
+   "relation/21105600"
+  ],
+  "mapped": {
+   "holes": 16,
+   "par": 65,
+   "lengthMeters": 5400,
+   "bunkers": 51,
+   "water": 0,
+   "greens": 23
+  }
+ },
+ {
+  "slug": "oustoen-country-club",
+  "name": "Oustøen Country Club",
+  "lat": 59.86697,
+  "lng": 10.57571,
+  "areaHa": 29.2,
+  "website": "https://www.occ.no/",
+  "phone": null,
+  "osm": [
+   "relation/3590874"
+  ],
+  "mapped": {
+   "holes": 16,
+   "par": 65,
+   "lengthMeters": 5090,
+   "bunkers": 29,
+   "water": 6,
+   "greens": 21
+  }
+ },
+ {
+  "slug": "polarsirkelen-golf",
+  "name": "Polarsirkelen Golf",
+  "lat": 66.31223,
+  "lng": 13.98294,
+  "areaHa": 18.6,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/11613606"
+  ],
+  "mapped": {
+   "holes": 9,
+   "par": 36,
+   "lengthMeters": 2540,
+   "bunkers": 6,
+   "water": 4,
+   "greens": 10
+  }
+ },
+ {
+  "slug": "preikestolen-golfklubb",
+  "name": "Preikestolen Golfklubb",
+  "lat": 58.99008,
+  "lng": 6.10962,
+  "areaHa": 18.6,
+  "website": "https://www.prgk.no/",
+  "phone": null,
+  "osm": [
+   "relation/18044667"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 1,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "randaberg-golfklubb",
+  "name": "Randaberg Golfklubb",
+  "lat": 59.02717,
+  "lng": 5.58902,
+  "areaHa": 16.8,
+  "website": "http://www.randaberg-golf.no/",
+  "phone": null,
+  "osm": [
+   "relation/16569449"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 12,
+   "water": 0,
+   "greens": 6
+  }
+ },
+ {
+  "slug": "ringerike-golfklubb",
+  "name": "Ringerike Golfklubb",
+  "lat": 60.34849,
+  "lng": 10.1005,
+  "areaHa": 13.4,
+  "website": "https://www.ringerikegk.no/",
+  "phone": null,
+  "osm": [
+   "relation/16481696"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "roros-golfpark",
+  "name": "Røros Golfpark",
+  "lat": 62.59129,
+  "lng": 11.35719,
+  "areaHa": 15.9,
+  "website": "https://www.rorosgolf.no/",
+  "phone": null,
+  "osm": [
+   "relation/9207448"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "sande-golfbane",
+  "name": "Sande Golfbane",
+  "lat": 59.60788,
+  "lng": 10.2209,
+  "areaHa": 32.2,
+  "website": "https://sandegk.no/",
+  "phone": null,
+  "osm": [
+   "relation/21290739"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 7,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "sandefjord-golfklubb",
+  "name": "Sandefjord Golfklubb",
+  "lat": 59.10616,
+  "lng": 10.18472,
+  "areaHa": 61.5,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "way/295571701"
+  ],
+  "mapped": {
+   "holes": 18,
+   "par": 71,
+   "lengthMeters": 5430,
+   "bunkers": 35,
+   "water": 7,
+   "greens": 18
+  }
+ },
+ {
+  "slug": "sandnes-golfklubb-baerheim-golfpark",
+  "name": "Sandnes Golfklubb (Bærheim Golfpark)",
+  "lat": 58.8733,
+  "lng": 5.69168,
+  "areaHa": 45.8,
+  "website": "https://www.sandnesgolfklubb.no/",
+  "phone": null,
+  "osm": [
+   "relation/16659210"
+  ],
+  "mapped": {
+   "holes": 18,
+   "par": 72,
+   "lengthMeters": 5340,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 18
+  }
+ },
+ {
+  "slug": "sauda-golfklubb",
+  "name": "Sauda Golfklubb",
+  "lat": 59.64618,
+  "lng": 6.32212,
+  "areaHa": 6.9,
+  "website": "https://www.saudagolf.no/",
+  "phone": null,
+  "osm": [
+   "relation/12171246"
+  ],
+  "mapped": {
+   "holes": 7,
+   "par": 22,
+   "lengthMeters": 980,
+   "bunkers": 10,
+   "water": 2,
+   "greens": 9
+  }
+ },
+ {
+  "slug": "smola-golfklubb",
+  "name": "Smøla Golfklubb",
+  "lat": 63.42156,
+  "lng": 7.86201,
+  "areaHa": 6.1,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/17399713"
+  ],
+  "mapped": {
+   "holes": 6,
+   "par": null,
+   "lengthMeters": 1110,
+   "bunkers": 3,
+   "water": 0,
+   "greens": 9
+  }
+ },
+ {
+  "slug": "sola-golfklubb",
+  "name": "Sola Golfklubb",
+  "lat": 58.88344,
+  "lng": 5.65765,
+  "areaHa": 102.5,
+  "website": "https://www.solagk.no/",
+  "phone": null,
+  "osm": [
+   "way/1220571581",
+   "relation/16642641",
+   "relation/16642642",
+   "relation/16642643"
+  ],
+  "mapped": {
+   "holes": 19,
+   "par": null,
+   "lengthMeters": 5130,
+   "bunkers": 41,
+   "water": 5,
+   "greens": 17
+  }
+ },
+ {
+  "slug": "solum-golfbane",
+  "name": "Solum Golfbane",
+  "lat": 59.46424,
+  "lng": 10.31118,
+  "areaHa": 49.0,
+  "website": null,
+  "phone": "+47 97632520",
+  "osm": [
+   "way/103301874"
+  ],
+  "mapped": {
+   "holes": 15,
+   "par": 58,
+   "lengthMeters": 4460,
+   "bunkers": 36,
+   "water": 7,
+   "greens": 17
+  }
+ },
+ {
+  "slug": "soon-golfbane",
+  "name": "Soon Golfbane",
+  "lat": 59.53456,
+  "lng": 10.68202,
+  "areaHa": 23.8,
+  "website": "https://soongolf.no/",
+  "phone": null,
+  "osm": [
+   "relation/3589314"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "sorknes-golf",
+  "name": "Sorknes Golf",
+  "lat": 61.17529,
+  "lng": 11.33459,
+  "areaHa": 71.4,
+  "website": null,
+  "phone": "+4795103334",
+  "osm": [
+   "way/882477253",
+   "way/882490227",
+   "relation/8720393"
+  ],
+  "mapped": {
+   "holes": 18,
+   "par": 72,
+   "lengthMeters": 5980,
+   "bunkers": 26,
+   "water": 2,
+   "greens": 21
+  }
+ },
+ {
+  "slug": "sotra-golfklubb",
+  "name": "Sotra Golfklubb",
+  "lat": 60.35124,
+  "lng": 5.08307,
+  "areaHa": 10.3,
+  "website": "https://sotragk.no/",
+  "phone": "+47 415 41 084",
+  "osm": [
+   "relation/4816119"
+  ],
+  "mapped": {
+   "holes": 9,
+   "par": 27,
+   "lengthMeters": 600,
+   "bunkers": 11,
+   "water": 0,
+   "greens": 16
+  }
+ },
+ {
+  "slug": "stavanger-golfklubb",
+  "name": "Stavanger Golfklubb",
+  "lat": 58.95892,
+  "lng": 5.66027,
+  "areaHa": 42.8,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "way/33065262"
+  ],
+  "mapped": {
+   "holes": 17,
+   "par": null,
+   "lengthMeters": 5160,
+   "bunkers": 37,
+   "water": 2,
+   "greens": 18
+  }
+ },
+ {
+  "slug": "stiklestad-golfklubb",
+  "name": "Stiklestad Golfklubb",
+  "lat": 63.81729,
+  "lng": 11.41669,
+  "areaHa": 46.2,
+  "website": "http://www.stiklestad-golfklubb.no/",
+  "phone": "+47 91 82 60 10",
+  "osm": [
+   "relation/5154115"
+  ],
+  "mapped": {
+   "holes": 17,
+   "par": 68,
+   "lengthMeters": 5650,
+   "bunkers": 60,
+   "water": 1,
+   "greens": 18
+  }
+ },
+ {
+  "slug": "stjordal-golfklubb",
+  "name": "Stjørdal Golfklubb",
+  "lat": 63.48732,
+  "lng": 10.93218,
+  "areaHa": 50.3,
+  "website": "https://stjordalgolf.no/",
+  "phone": "+47 90 08 40 04",
+  "osm": [
+   "relation/5171349"
+  ],
+  "mapped": {
+   "holes": 18,
+   "par": null,
+   "lengthMeters": 5310,
+   "bunkers": 17,
+   "water": 6,
+   "greens": 18
+  }
+ },
+ {
+  "slug": "stord-golfpark",
+  "name": "Stord Golfpark",
+  "lat": 59.80537,
+  "lng": 5.51284,
+  "areaHa": 18.6,
+  "website": "https://www.stordgolf.no/",
+  "phone": "+47 53 41 54 51;+47 90693303",
+  "osm": [
+   "relation/4842612"
+  ],
+  "mapped": {
+   "holes": 7,
+   "par": 27,
+   "lengthMeters": 1740,
+   "bunkers": 8,
+   "water": 3,
+   "greens": 11
+  }
+ },
+ {
+  "slug": "sunndal-golfklubb",
+  "name": "Sunndal Golfklubb",
+  "lat": 62.66267,
+  "lng": 8.53584,
+  "areaHa": 6.8,
+  "website": "http://www.sunndal-golfklubb.no/",
+  "phone": "+47 957 26 500",
+  "osm": [
+   "relation/4789176"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "surnadal-golfklubb",
+  "name": "Surnadal Golfklubb",
+  "lat": 62.89753,
+  "lng": 8.56252,
+  "areaHa": 14.8,
+  "website": "http://www.surnadal-golfklubb.no/",
+  "phone": "+47 95 94 11 02;+47 91 53 15 65",
+  "osm": [
+   "relation/4846459"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "tjome-golfklubb",
+  "name": "Tjøme Golfklubb",
+  "lat": 59.10942,
+  "lng": 10.39066,
+  "areaHa": 26.9,
+  "website": "https://tjomegolfklubb.no",
+  "phone": "+47 33 39 15 10",
+  "osm": [
+   "way/53933833"
+  ],
+  "mapped": {
+   "holes": 1,
+   "par": 4,
+   "lengthMeters": 300,
+   "bunkers": 2,
+   "water": 0,
+   "greens": 1
+  }
+ },
+ {
+  "slug": "tromso-golfpark",
+  "name": "Tromsø Golfpark",
+  "lat": 69.65723,
+  "lng": 19.60665,
+  "areaHa": 37.0,
+  "website": "https://www.tromsogolf.com/",
+  "phone": null,
+  "osm": [
+   "relation/2263067"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 38,
+   "water": 5,
+   "greens": 28
+  }
+ },
+ {
+  "slug": "trondheim-golfklubb",
+  "name": "Trondheim Golfklubb",
+  "lat": 63.42115,
+  "lng": 10.33762,
+  "areaHa": 20.6,
+  "website": "https://www.golfklubben.no/",
+  "phone": null,
+  "osm": [
+   "relation/1775652"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 23,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "trondheim-par3-golf-havstein-golf",
+  "name": "Trondheim Par3 Golf (Havstein Golf)",
+  "lat": 63.4068,
+  "lng": 10.3667,
+  "areaHa": 10.8,
+  "website": "https://www.trondheimpar3golf.no/",
+  "phone": null,
+  "osm": [
+   "relation/3590881"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "trysilfjellet-golf",
+  "name": "Trysilfjellet Golf",
+  "lat": 61.29331,
+  "lng": 12.25151,
+  "areaHa": 34.8,
+  "website": "http://www.trysil.no/no/A/Trysilfjellet-Golf/",
+  "phone": null,
+  "osm": [
+   "relation/3589337"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 36,
+   "water": 0,
+   "greens": 7
+  }
+ },
+ {
+  "slug": "tyrifjord-golfklubb",
+  "name": "Tyrifjord Golfklubb",
+  "lat": 60.05068,
+  "lng": 10.25364,
+  "areaHa": 44.3,
+  "website": "https://tyrifjord-golfklubb.no",
+  "phone": null,
+  "osm": [
+   "relation/16452259"
+  ],
+  "mapped": {
+   "holes": 15,
+   "par": 61,
+   "lengthMeters": 5030,
+   "bunkers": 56,
+   "water": 3,
+   "greens": 23
+  }
+ },
+ {
+  "slug": "tysnes-golfklubb",
+  "name": "Tysnes Golfklubb",
+  "lat": 60.01502,
+  "lng": 5.54871,
+  "areaHa": 5.8,
+  "website": "https://tysnesgolf.no/",
+  "phone": "+47 97 95 69 77",
+  "osm": [
+   "relation/5133766"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 4,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "tonsberg-golfklubb",
+  "name": "Tønsberg Golfklubb",
+  "lat": 59.33277,
+  "lng": 10.30385,
+  "areaHa": 18.0,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "way/1544091823"
+  ],
+  "mapped": {
+   "holes": 8,
+   "par": 28,
+   "lengthMeters": 1750,
+   "bunkers": 9,
+   "water": 0,
+   "greens": 9
+  }
+ },
+ {
+  "slug": "ullensaker-golfklubb",
+  "name": "Ullensaker Golfklubb",
+  "lat": 60.15444,
+  "lng": 11.09622,
+  "areaHa": 18.0,
+  "website": "https://www.ugk.no/",
+  "phone": null,
+  "osm": [
+   "relation/16712990"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "utsikten-golfpark",
+  "name": "Utsikten Golfpark",
+  "lat": 58.31568,
+  "lng": 7.00119,
+  "areaHa": 33.4,
+  "website": "http://utsikten.no/golfpark/",
+  "phone": null,
+  "osm": [
+   "relation/11870859"
+  ],
+  "mapped": {
+   "holes": 12,
+   "par": 46,
+   "lengthMeters": 3280,
+   "bunkers": 29,
+   "water": 6,
+   "greens": 14
+  }
+ },
+ {
+  "slug": "varanger-golfpark",
+  "name": "Varanger Golfpark",
+  "lat": 70.11163,
+  "lng": 29.36716,
+  "areaHa": 9.6,
+  "website": "https://varangergolf.no/",
+  "phone": null,
+  "osm": [
+   "relation/15007232"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 15,
+   "water": 0,
+   "greens": 9
+  }
+ },
+ {
+  "slug": "vestfold-golfklubb",
+  "name": "Vestfold Golfklubb",
+  "lat": 59.24121,
+  "lng": 10.35225,
+  "areaHa": 79.0,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "way/179893842"
+  ],
+  "mapped": {
+   "holes": 17,
+   "par": 68,
+   "lengthMeters": 5960,
+   "bunkers": 74,
+   "water": 2,
+   "greens": 31
+  }
+ },
+ {
+  "slug": "vigra-golfklubb",
+  "name": "Vigra Golfklubb",
+  "lat": 62.53204,
+  "lng": 6.13238,
+  "areaHa": 30.2,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/6211291"
+  ],
+  "mapped": {
+   "holes": 7,
+   "par": 24,
+   "lengthMeters": 1100,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 9
+  }
+ },
+ {
+  "slug": "voss-golf-og-aktivitetspark",
+  "name": "Voss Golf og Aktivitetspark",
+  "lat": 60.68289,
+  "lng": 6.48782,
+  "areaHa": 24.6,
+  "website": "https://www.vossgolf.no/",
+  "phone": null,
+  "osm": [
+   "relation/3590884"
+  ],
+  "mapped": {
+   "holes": 9,
+   "par": null,
+   "lengthMeters": 2860,
+   "bunkers": 41,
+   "water": 3,
+   "greens": 10
+  }
+ },
+ {
+  "slug": "vradal-golfklubb",
+  "name": "Vrådal Golfklubb",
+  "lat": 59.31763,
+  "lng": 8.48149,
+  "areaHa": 17.7,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "way/1548934377"
+  ],
+  "mapped": {
+   "holes": 8,
+   "par": 30,
+   "lengthMeters": 2040,
+   "bunkers": 11,
+   "water": 0,
+   "greens": 10
+  }
+ },
+ {
+  "slug": "ornefjell-golfbane",
+  "name": "Ørnefjell Golfbane",
+  "lat": 59.4875,
+  "lng": 7.39874,
+  "areaHa": 14.8,
+  "website": null,
+  "phone": null,
+  "osm": [
+   "relation/10487296"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 0,
+   "water": 0,
+   "greens": 0
+  }
+ },
+ {
+  "slug": "oya-golfpark",
+  "name": "Øya Golfpark",
+  "lat": 59.3045,
+  "lng": 11.15035,
+  "areaHa": 12.2,
+  "website": "https://www.oyagolfpark.no/",
+  "phone": null,
+  "osm": [
+   "relation/3590845"
+  ],
+  "mapped": {
+   "holes": null,
+   "par": null,
+   "lengthMeters": null,
+   "bunkers": 3,
+   "water": 0,
+   "greens": 0
+  }
+ }
+]

@@ -1,0 +1,181 @@
+{
+  "_note": "Redaksjonelle vurderinger (1–10). Startverdier satt av redaksjonen; juster fritt. Felter: difficulty, quality, condition, scenery, value. 'overall' beregnes automatisk. 'facts' overstyrer kartdata og skal kun inneholde bekreftede opplysninger.",
+  "courses": {
+    "oslo-golfklubb-bogstad": {
+      "type": "park",
+      "featured": true,
+      "tagline": "Nasjonens eldste klubb, ved Bogstadvannet",
+      "ratings": { "difficulty": 7.5, "quality": 9.2, "condition": 9.0, "scenery": 8.4, "value": 6.0 },
+      "text": "Norges eldste golfklubb ligger i et modent parklandskap ved Bogstadvannet, med gamle trær som rammer inn smale fairwayer. Banen belønner presisjon foran lengde, og greenene er blant de raskeste i landet. Klubbtradisjon og stillhet preger hele anlegget.",
+      "facts": { "established": 1924 }
+    },
+    "miklagard-golf": {
+      "type": "park",
+      "featured": true,
+      "tagline": "Turneringsbanen på Romerike",
+      "ratings": { "difficulty": 8.6, "quality": 9.3, "condition": 9.1, "scenery": 7.6, "value": 6.4 },
+      "text": "Miklagard er tegnet for turneringsspill, med lange hull, store greener og vann som kommer i spill i avgjørende øyeblikk. Banen har vært arena for internasjonale proffturneringer og stiller krav til hele spillet. En av de mest komplette testene i Norge.",
+      "facts": { "architect": "Robert Trent Jones Jr." }
+    },
+    "losby-golfklubb": {
+      "type": "skog",
+      "featured": true,
+      "tagline": "Skogsbane i Østmarka",
+      "ratings": { "difficulty": 8.3, "quality": 9.0, "condition": 8.8, "scenery": 8.6, "value": 6.6 },
+      "text": "Losby slynger seg gjennom granskog og åpne jorder ved Losby gods, med høydeforskjeller som gjør hvert hull til sitt eget rom. Avslutningen regnes som en av de mest krevende på Østlandet. Herregården gir anlegget en sjelden ro.",
+      "facts": {}
+    },
+    "lofoten-golf-links": {
+      "type": "links",
+      "featured": true,
+      "tagline": "Midnattssol på Gimsøya",
+      "ratings": { "difficulty": 7.8, "quality": 9.1, "condition": 8.2, "scenery": 10.0, "value": 7.8 },
+      "text": "Lofoten Links ligger ytterst mot havet på Gimsøya, med hull som balanserer på svaberg og strandlinje. Om sommeren kan du spille under midnattssolen, og vinden fra Vestfjorden avgjør hvor lang banen egentlig er. Et av de mest spektakulære golfstedene i Norden.",
+      "facts": {}
+    },
+    "kongsvinger-golfklubb": {
+      "type": "skog",
+      "featured": true,
+      "tagline": "Furuskog ved Vingersjøen",
+      "ratings": { "difficulty": 7.6, "quality": 8.8, "condition": 8.7, "scenery": 8.2, "value": 7.9 },
+      "text": "Kongsvinger regnes blant landets fineste skogsbaner, med fairwayer skåret gjennom høy furuskog på sandgrunn. Den lette jorden gir god drenering og fast spill hele sesongen. Rolig, privat og konsekvent i kvalitet.",
+      "facts": {}
+    },
+    "byneset-golfklubb": {
+      "type": "kyst",
+      "featured": true,
+      "tagline": "Utsikt over Trondheimsfjorden",
+      "ratings": { "difficulty": 7.4, "quality": 8.5, "condition": 8.2, "scenery": 9.2, "value": 7.6 },
+      "text": "Byneset ligger høyt over Trondheimsfjorden, og nesten hvert hull har fjorden i bakgrunnen. Kupert terreng og vind gjør banen mer krevende enn kortet tilsier. En av Midt-Norges mest naturskjønne runder.",
+      "facts": {}
+    },
+    "oustoen-country-club": {
+      "type": "kyst",
+      "featured": true,
+      "tagline": "Privat øy i indre Oslofjord",
+      "ratings": { "difficulty": 7.2, "quality": 9.0, "condition": 9.2, "scenery": 9.4, "value": 4.5 },
+      "text": "Oustøen er en privat klubb på en egen øy i Oslofjorden, kun tilgjengelig med båt. Banen følger øyas svaberg og vik, med sjøen tett på flere hull. Eksklusivt i ordets egentlige betydning.",
+      "facts": {}
+    },
+    "sola-golfklubb": {
+      "type": "links",
+      "featured": true,
+      "tagline": "Sanddyner ved Solastranden",
+      "ratings": { "difficulty": 7.7, "quality": 8.6, "condition": 8.3, "scenery": 8.8, "value": 7.4 },
+      "text": "Sola ligger blant sanddyner og marehalm ved Solastranden, noe av det nærmeste Norge kommer ekte linksgolf. Vinden fra Nordsjøen er en konstant motspiller, og lave slag belønnes. Fast, rask og ærlig golf.",
+      "facts": {}
+    },
+    "stavanger-golfklubb": {
+      "type": "park",
+      "tagline": "Klassisk parkbane ved Stokkavannet",
+      "ratings": { "difficulty": 7.4, "quality": 8.6, "condition": 8.5, "scenery": 7.8, "value": 7.0 },
+      "text": "En tradisjonsrik parkbane med modne trær og vann i spill, kort fra Stavanger sentrum. Banen er velholdt og variert, med flere hull som krever nøye plassering fra tee.",
+      "facts": {}
+    },
+    "baerum-golfklubb": {
+      "type": "skog",
+      "tagline": "Kupert skogsgolf i Bærumsmarka",
+      "ratings": { "difficulty": 7.9, "quality": 8.3, "condition": 8.2, "scenery": 7.9, "value": 6.8 },
+      "text": "Bærum er en kupert skogsbane der høydeforskjellene preger nesten hvert slag. Smale fairwayer og skrånende greener gjør den mer krevende enn lengden tilsier.",
+      "facts": {}
+    },
+    "borre-golfbane": {
+      "type": "park",
+      "tagline": "Vestfolds kulturlandskap",
+      "ratings": { "difficulty": 7.0, "quality": 8.1, "condition": 8.0, "scenery": 8.0, "value": 8.0 },
+      "text": "Borre ligger i det åpne kulturlandskapet nær Borrehaugene og Oslofjorden. Bred, innbydende og variert — en bane for både lav og høy handicap.",
+      "facts": {}
+    },
+    "vestfold-golfklubb": {
+      "type": "skog",
+      "tagline": "Skog og bekkedaler i Vestfold",
+      "ratings": { "difficulty": 7.8, "quality": 8.5, "condition": 8.4, "scenery": 8.0, "value": 7.6 },
+      "text": "En etablert skogsbane der bunkerne er mange og godt plassert. Regnes som en av Vestfolds mest krevende baner.",
+      "facts": {}
+    },
+    "gamle-fredrikstad-golfklubb": {
+      "type": "park",
+      "tagline": "Åpent landskap ved Glomma",
+      "ratings": { "difficulty": 7.5, "quality": 8.3, "condition": 8.2, "scenery": 7.5, "value": 7.9 },
+      "text": "Lang og åpen bane der vinden og mange vannhindre setter standarden. Godt egnet for spillere som vil teste lengdespillet.",
+      "facts": {}
+    },
+    "atlungstad-golf": {
+      "type": "park",
+      "tagline": "Ved Mjøsa og det gamle brenneriet",
+      "ratings": { "difficulty": 7.6, "quality": 8.4, "condition": 8.3, "scenery": 8.7, "value": 8.2 },
+      "text": "Atlungstad strekker seg langs Mjøsa ved det historiske brenneriet, med vid utsikt over innsjøen. En lang og romslig bane med godt vedlikehold.",
+      "facts": {}
+    },
+    "hauger-golfklubb": {
+      "type": "park",
+      "tagline": "Romerike-klassiker",
+      "ratings": { "difficulty": 7.3, "quality": 8.2, "condition": 8.3, "scenery": 7.2, "value": 7.4 },
+      "text": "Hauger er en solid og velholdt parkbane med god flyt mellom hullene. Mange bunkere og et par vannhull holder konsentrasjonen oppe hele runden.",
+      "facts": {}
+    },
+    "tromso-golfpark": {
+      "type": "fjell",
+      "tagline": "Arktisk golf under midnattssol",
+      "ratings": { "difficulty": 6.8, "quality": 7.8, "condition": 7.4, "scenery": 9.5, "value": 8.4 },
+      "text": "Golf i Breivikeidet med alpine tinder på alle kanter. Den korte sesongen kompenseres med døgnåpent lys midtsommers — en opplevelse du ikke finner sørpå.",
+      "facts": {}
+    },
+    "banak-links-golfpark": {
+      "type": "links",
+      "tagline": "Ved Porsangerfjorden",
+      "ratings": { "difficulty": 6.4, "quality": 7.2, "condition": 7.0, "scenery": 9.0, "value": 8.8 },
+      "text": "En av verdens nordligste baner, på sandmoene ved Porsangerfjorden. Rå, enkel og uforglemmelig i midnattslyset.",
+      "facts": {}
+    },
+    "bleik-golfstrombane": {
+      "type": "links",
+      "tagline": "Atlanterhavet på Andøya",
+      "ratings": { "difficulty": 6.9, "quality": 7.4, "condition": 7.0, "scenery": 9.6, "value": 8.6 },
+      "text": "Bleik ligger rett ved en av Norges lengste sandstrender, med Atlanterhavet og Bleiksøya som kulisse. Vinden er alltid med i regnestykket.",
+      "facts": {}
+    },
+    "hafjell-golf": {
+      "type": "fjell",
+      "tagline": "Fjellgolf i Gudbrandsdalen",
+      "ratings": { "difficulty": 6.9, "quality": 7.6, "condition": 7.5, "scenery": 8.6, "value": 8.0 },
+      "text": "En kort, men kupert fjellbane med utsikt over Gudbrandsdalen. Mange blinde slag og skrånende leier gjør den mer teknisk enn lengden tilsier.",
+      "facts": {}
+    },
+    "kjekstad-golfklubb": {
+      "type": "park",
+      "tagline": "Bølgende terreng i Røyken",
+      "ratings": { "difficulty": 7.4, "quality": 8.2, "condition": 8.1, "scenery": 7.8, "value": 7.5 },
+      "text": "Kjekstad har et bølgende landskap med gode greener og variert hullrekkefølge. En populær bane for hele Asker og Drammensregionen.",
+      "facts": {}
+    },
+    "evje-golfpark": {
+      "type": "skog",
+      "tagline": "Furumoer i Setesdal",
+      "ratings": { "difficulty": 7.1, "quality": 8.0, "condition": 8.1, "scenery": 8.0, "value": 8.6 },
+      "text": "Evje ligger på tørre furumoer ved Otra, med lang sesong og fast spilleflate. Mye bane for pengene.",
+      "facts": {}
+    },
+    "nes-golfklubb": {
+      "type": "park",
+      "tagline": "Åpent jordbrukslandskap",
+      "ratings": { "difficulty": 6.8, "quality": 7.8, "condition": 7.9, "scenery": 7.0, "value": 8.4 },
+      "text": "En åpen og tilgjengelig bane i Nes på Romerike, med brede fairwayer og god flyt. Passer godt for spillere på alle nivåer.",
+      "facts": {}
+    },
+    "stiklestad-golfklubb": {
+      "type": "park",
+      "tagline": "Historisk grunn i Verdal",
+      "ratings": { "difficulty": 7.2, "quality": 8.0, "condition": 7.9, "scenery": 8.0, "value": 8.2 },
+      "text": "Stiklestad ligger i det historiske kulturlandskapet i Verdal, med mange bunkere og vid utsikt over Trøndelag. En av regionens mest anerkjente baner.",
+      "facts": {}
+    },
+    "sorknes-golf": {
+      "type": "skog",
+      "tagline": "Solør-skogen",
+      "ratings": { "difficulty": 7.2, "quality": 8.2, "condition": 8.2, "scenery": 7.8, "value": 8.5 },
+      "text": "Sorknes er en romslig skogsbane i Solør med sandgrunn og god drenering. Godt vedlikehold og rolige omgivelser.",
+      "facts": {}
+    }
+  }
+}

@@ -1,0 +1,510 @@
+{
+ "arendal-omegn-golfklubb": {
+  "municipality": "Tvedestrand",
+  "county": "Agder"
+ },
+ "asker-golfklubb": {
+  "municipality": "Asker",
+  "county": "Akershus"
+ },
+ "askim-golfklubb": {
+  "municipality": "Indre Østfold",
+  "county": "Østfold"
+ },
+ "atlungstad-golf": {
+  "municipality": "Stange",
+  "county": "Innlandet"
+ },
+ "aurskog-golfpark": {
+  "municipality": "Aurskog-Høland",
+  "county": "Akershus"
+ },
+ "austratt-golfklubb": {
+  "municipality": "Ørland",
+  "county": "Trøndelag"
+ },
+ "ballerud-golfbane": {
+  "municipality": "Bærum",
+  "county": "Akershus"
+ },
+ "bamble-golfpark": {
+  "municipality": "Bamble",
+  "county": "Telemark"
+ },
+ "banak-links-golfpark": {
+  "municipality": "Porsanger",
+  "county": "Finnmark"
+ },
+ "bentsrod": {
+  "municipality": "Larvik",
+  "county": "Vestfold"
+ },
+ "bergen-golfklubb": {
+  "municipality": "Bergen",
+  "county": "Vestland"
+ },
+ "bjavann": {
+  "municipality": "Kristiansand",
+  "county": "Agder"
+ },
+ "bjornefjorden-golfklubb": {
+  "municipality": "Bjørnafjorden",
+  "county": "Vestland"
+ },
+ "bleik-golfstrombane": {
+  "municipality": "Andøy",
+  "county": "Nordland"
+ },
+ "bodo-golfpark": {
+  "municipality": "Bodø",
+  "county": "Nordland"
+ },
+ "borre-golfbane": {
+  "municipality": "Horten",
+  "county": "Vestfold"
+ },
+ "borregaard-golfbane": {
+  "municipality": "Sarpsborg",
+  "county": "Østfold"
+ },
+ "byneset-golfklubb": {
+  "municipality": "Trondheim",
+  "county": "Trøndelag"
+ },
+ "baerum-golfklubb": {
+  "municipality": "Bærum",
+  "county": "Akershus"
+ },
+ "dalane-golfklubb": {
+  "municipality": "Sokndal",
+  "county": "Rogaland"
+ },
+ "drammen-golfklubb": {
+  "municipality": "Drammen",
+  "county": "Buskerud"
+ },
+ "drobak-golfklubb": {
+  "municipality": "Frogn",
+  "county": "Akershus"
+ },
+ "egersund-golfklubb": {
+  "municipality": "Eigersund",
+  "county": "Rogaland"
+ },
+ "eiker-golfklubb": {
+  "municipality": "Drammen",
+  "county": "Buskerud"
+ },
+ "ekholt-golfpark": {
+  "municipality": "Moss",
+  "county": "Østfold"
+ },
+ "elverum-golf": {
+  "municipality": "Elverum",
+  "county": "Innlandet"
+ },
+ "evje-golfpark": {
+  "municipality": "Moss",
+  "county": "Østfold"
+ },
+ "fana-golfklubb": {
+  "municipality": "Bergen",
+  "county": "Vestland"
+ },
+ "fet-golfklubb": {
+  "municipality": "Lillestrøm",
+  "county": "Akershus"
+ },
+ "fredriksten-golfpark": {
+  "municipality": "Halden",
+  "county": "Østfold"
+ },
+ "gamle-fredrikstad-golfklubb": {
+  "municipality": "Fredrikstad",
+  "county": "Østfold"
+ },
+ "gjerdrum-golfklubb": {
+  "municipality": "Gjerdrum",
+  "county": "Akershus"
+ },
+ "gjersjoen-golfbane": {
+  "municipality": "Nordre Follo",
+  "county": "Akershus"
+ },
+ "grimstad-golfbane": {
+  "municipality": "Grimstad",
+  "county": "Agder"
+ },
+ "grini-golfklubb": {
+  "municipality": "Bærum",
+  "county": "Akershus"
+ },
+ "groruddalen-golfklubb": {
+  "municipality": "Oslo",
+  "county": "Oslo"
+ },
+ "gronmo-golfklubb": {
+  "municipality": "Oslo",
+  "county": "Oslo"
+ },
+ "hafjell-golf": {
+  "municipality": "Øyer",
+  "county": "Innlandet"
+ },
+ "haga-golfklubb": {
+  "municipality": "Bærum",
+  "county": "Akershus"
+ },
+ "hakadal-golfklubb": {
+  "municipality": "Nittedal",
+  "county": "Akershus"
+ },
+ "hardanger-golfklubb": {
+  "municipality": "Kvam herad",
+  "county": "Vestland"
+ },
+ "hardangervidda-golfpark": {
+  "municipality": "Eidfjord",
+  "county": "Vestland"
+ },
+ "hareid-golfbane": {
+  "municipality": "Hareid",
+  "county": "Møre og Romsdal"
+ },
+ "harstad-golfklubb": {
+  "municipality": "Harstad",
+  "county": "Troms"
+ },
+ "hasvik-golfklubb": {
+  "municipality": "Hasvik",
+  "county": "Finnmark"
+ },
+ "haugaland-golfbane-sveio": {
+  "municipality": "Sveio",
+  "county": "Vestland"
+ },
+ "hauger-golfklubb": {
+  "municipality": "Nittedal",
+  "county": "Akershus"
+ },
+ "herdla-golfklubb": {
+  "municipality": "Askøy",
+  "county": "Vestland"
+ },
+ "hevingen-golfbane": {
+  "municipality": "Sarpsborg",
+  "county": "Østfold"
+ },
+ "hitra-golfklubb": {
+  "municipality": "Hitra",
+  "county": "Trøndelag"
+ },
+ "hof-golfbane": {
+  "municipality": "Holmestrand",
+  "county": "Vestfold"
+ },
+ "holtsmark-golf": {
+  "municipality": "Lier",
+  "county": "Buskerud"
+ },
+ "hurum-golfklubb": {
+  "municipality": "Asker",
+  "county": "Akershus"
+ },
+ "huseby-hanko-golfklubb": {
+  "municipality": "Fredrikstad",
+  "county": "Østfold"
+ },
+ "imjelt-golfsenter": {
+  "municipality": "Drammen",
+  "county": "Buskerud"
+ },
+ "jaeren-golfklubb": {
+  "municipality": "Time",
+  "county": "Rogaland"
+ },
+ "karmoy-golfklubb": {
+  "municipality": "Karmøy",
+  "county": "Rogaland"
+ },
+ "kjekstad-golfklubb": {
+  "municipality": "Asker",
+  "county": "Akershus"
+ },
+ "klaebu-golfklubb": {
+  "municipality": "Trondheim",
+  "county": "Trøndelag"
+ },
+ "kongsberg-golfbane": {
+  "municipality": "Kongsberg",
+  "county": "Buskerud"
+ },
+ "kongsvinger-golfklubb": {
+  "municipality": "Kongsvinger",
+  "county": "Innlandet"
+ },
+ "kragero-golfklubb": {
+  "municipality": "Kragerø",
+  "county": "Telemark"
+ },
+ "kristiansand-golfklubb": {
+  "municipality": "Kristiansand",
+  "county": "Agder"
+ },
+ "kristiansund-og-omegn-golfklubb": {
+  "municipality": "Kristiansund",
+  "county": "Møre og Romsdal"
+ },
+ "krokhol-golfklubb": {
+  "municipality": "Nordre Follo",
+  "county": "Akershus"
+ },
+ "kvenvikmoen-golf": {
+  "municipality": "Alta",
+  "county": "Finnmark"
+ },
+ "kvinnherad-golfklubb-underheim-golfbane": {
+  "municipality": "Kvinnherad",
+  "county": "Vestland"
+ },
+ "langaker": {
+  "municipality": "Kragerø",
+  "county": "Telemark"
+ },
+ "lillestrom-golf-klubb": {
+  "municipality": "Lillestrøm",
+  "county": "Akershus"
+ },
+ "lofoten-golf-links": {
+  "municipality": "Vågan",
+  "county": "Nordland"
+ },
+ "lommedalen-golfklubb": {
+  "municipality": "Bærum",
+  "county": "Akershus"
+ },
+ "losby-golfklubb": {
+  "municipality": "Lørenskog",
+  "county": "Akershus"
+ },
+ "meland-golf": {
+  "municipality": "Alver",
+  "county": "Vestland"
+ },
+ "midjo-golfbane": {
+  "municipality": "Steinkjer",
+  "county": "Trøndelag"
+ },
+ "miklagard-golf": {
+  "municipality": "Ullensaker",
+  "county": "Akershus"
+ },
+ "moa-golfsenter": {
+  "municipality": "Ålesund",
+  "county": "Møre og Romsdal"
+ },
+ "mork-golfbane": {
+  "municipality": "Indre Østfold",
+  "county": "Østfold"
+ },
+ "namsos-golfbane": {
+  "municipality": "Namsos",
+  "county": "Trøndelag"
+ },
+ "nes-golfklubb": {
+  "municipality": "Nes",
+  "county": "Akershus"
+ },
+ "nesfjellet-golf": {
+  "municipality": "Nesbyen",
+  "county": "Buskerud"
+ },
+ "nordhaug-golfklubb": {
+  "municipality": "Bærum",
+  "county": "Akershus"
+ },
+ "norefjell-golf": {
+  "municipality": "Krødsherad",
+  "county": "Buskerud"
+ },
+ "norsjo-golfpark": {
+  "municipality": "Nome",
+  "county": "Telemark"
+ },
+ "notteroy-golfklubb": {
+  "municipality": "Færder",
+  "county": "Vestfold"
+ },
+ "onsoy-golfbane": {
+  "municipality": "Fredrikstad",
+  "county": "Østfold"
+ },
+ "oppdal-golfbane": {
+  "municipality": "Oppdal",
+  "county": "Trøndelag"
+ },
+ "oppegard-golfklubb": {
+  "municipality": "Nordre Follo",
+  "county": "Akershus"
+ },
+ "oslo-golfklubb-bogstad": {
+  "municipality": "Oslo",
+  "county": "Oslo"
+ },
+ "oustoen-country-club": {
+  "municipality": "Bærum",
+  "county": "Akershus"
+ },
+ "polarsirkelen-golf": {
+  "municipality": "Rana",
+  "county": "Nordland"
+ },
+ "preikestolen-golfklubb": {
+  "municipality": "Strand",
+  "county": "Rogaland"
+ },
+ "randaberg-golfklubb": {
+  "municipality": "Randaberg",
+  "county": "Rogaland"
+ },
+ "ringerike-golfklubb": {
+  "municipality": "Ringerike",
+  "county": "Buskerud"
+ },
+ "roros-golfpark": {
+  "municipality": "Røros",
+  "county": "Trøndelag"
+ },
+ "sande-golfbane": {
+  "municipality": "Holmestrand",
+  "county": "Vestfold"
+ },
+ "sandefjord-golfklubb": {
+  "municipality": "Sandefjord",
+  "county": "Vestfold"
+ },
+ "sandnes-golfklubb-baerheim-golfpark": {
+  "municipality": "Sandnes",
+  "county": "Rogaland"
+ },
+ "sauda-golfklubb": {
+  "municipality": "Sauda",
+  "county": "Rogaland"
+ },
+ "smola-golfklubb": {
+  "municipality": "Smøla",
+  "county": "Møre og Romsdal"
+ },
+ "sola-golfklubb": {
+  "municipality": "Sola",
+  "county": "Rogaland"
+ },
+ "solum-golfbane": {
+  "municipality": "Holmestrand",
+  "county": "Vestfold"
+ },
+ "soon-golfbane": {
+  "municipality": "Vestby",
+  "county": "Akershus"
+ },
+ "sorknes-golf": {
+  "municipality": "Åmot",
+  "county": "Innlandet"
+ },
+ "sotra-golfklubb": {
+  "municipality": "Øygarden",
+  "county": "Vestland"
+ },
+ "stavanger-golfklubb": {
+  "municipality": "Stavanger",
+  "county": "Rogaland"
+ },
+ "stiklestad-golfklubb": {
+  "municipality": "Verdal",
+  "county": "Trøndelag"
+ },
+ "stjordal-golfklubb": {
+  "municipality": "Stjørdal",
+  "county": "Trøndelag"
+ },
+ "stord-golfpark": {
+  "municipality": "Stord",
+  "county": "Vestland"
+ },
+ "sunndal-golfklubb": {
+  "municipality": "Sunndal",
+  "county": "Møre og Romsdal"
+ },
+ "surnadal-golfklubb": {
+  "municipality": "Surnadal",
+  "county": "Møre og Romsdal"
+ },
+ "tjome-golfklubb": {
+  "municipality": "Færder",
+  "county": "Vestfold"
+ },
+ "tromso-golfpark": {
+  "municipality": "Tromsø",
+  "county": "Troms"
+ },
+ "trondheim-golfklubb": {
+  "municipality": "Trondheim",
+  "county": "Trøndelag"
+ },
+ "trondheim-par3-golf-havstein-golf": {
+  "municipality": "Trondheim",
+  "county": "Trøndelag"
+ },
+ "trysilfjellet-golf": {
+  "municipality": "Trysil",
+  "county": "Innlandet"
+ },
+ "tyrifjord-golfklubb": {
+  "municipality": "Hole",
+  "county": "Buskerud"
+ },
+ "tysnes-golfklubb": {
+  "municipality": "Tysnes",
+  "county": "Vestland"
+ },
+ "tonsberg-golfklubb": {
+  "municipality": "Tønsberg",
+  "county": "Vestfold"
+ },
+ "ullensaker-golfklubb": {
+  "municipality": "Ullensaker",
+  "county": "Akershus"
+ },
+ "utsikten-golfpark": {
+  "municipality": "Kvinesdal",
+  "county": "Agder"
+ },
+ "varanger-golfpark": {
+  "municipality": "Vadsø",
+  "county": "Finnmark"
+ },
+ "vestfold-golfklubb": {
+  "municipality": "Sandefjord",
+  "county": "Vestfold"
+ },
+ "vigra-golfklubb": {
+  "municipality": "Giske",
+  "county": "Møre og Romsdal"
+ },
+ "voss-golf-og-aktivitetspark": {
+  "municipality": "Voss",
+  "county": "Vestland"
+ },
+ "vradal-golfklubb": {
+  "municipality": "Kviteseid",
+  "county": "Telemark"
+ },
+ "ornefjell-golfbane": {
+  "municipality": "Bykle",
+  "county": "Agder"
+ },
+ "oya-golfpark": {
+  "municipality": "Sarpsborg",
+  "county": "Østfold"
+ }
+}

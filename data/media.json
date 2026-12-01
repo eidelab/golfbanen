@@ -1,0 +1,50 @@
+{
+  "lofoten-golf-links": {
+    "poster": "/media/lofoten-golf-links/poster.jpg",
+    "thumb": "/media/lofoten-golf-links/thumb.jpg",
+    "source": "higgsfield",
+    "video": "/media/lofoten-golf-links/aerial.mp4"
+  },
+  "losby-golfklubb": {
+    "poster": "/media/losby-golfklubb/poster.jpg",
+    "thumb": "/media/losby-golfklubb/thumb.jpg",
+    "source": "higgsfield",
+    "video": "/media/losby-golfklubb/aerial.mp4"
+  },
+  "kongsvinger-golfklubb": {
+    "poster": "/media/kongsvinger-golfklubb/poster.jpg",
+    "thumb": "/media/kongsvinger-golfklubb/thumb.jpg",
+    "source": "higgsfield",
+    "video": "/media/kongsvinger-golfklubb/aerial.mp4"
+  },
+  "byneset-golfklubb": {
+    "poster": "/media/byneset-golfklubb/poster.jpg",
+    "thumb": "/media/byneset-golfklubb/thumb.jpg",
+    "source": "higgsfield",
+    "video": "/media/byneset-golfklubb/aerial.mp4"
+  },
+  "miklagard-golf": {
+    "poster": "/media/miklagard-golf/poster.jpg",
+    "thumb": "/media/miklagard-golf/thumb.jpg",
+    "source": "higgsfield",
+    "video": "/media/miklagard-golf/aerial.mp4"
+  },
+  "oslo-golfklubb-bogstad": {
+    "poster": "/media/oslo-golfklubb-bogstad/poster.jpg",
+    "thumb": "/media/oslo-golfklubb-bogstad/thumb.jpg",
+    "source": "higgsfield",
+    "video": "/media/oslo-golfklubb-bogstad/aerial.mp4"
+  },
+  "oustoen-country-club": {
+    "poster": "/media/oustoen-country-club/poster.jpg",
+    "thumb": "/media/oustoen-country-club/thumb.jpg",
+    "source": "higgsfield",
+    "video": "/media/oustoen-country-club/aerial.mp4"
+  },
+  "atlungstad-golf": {
+    "poster": "/media/atlungstad-golf/poster.jpg",
+    "thumb": "/media/atlungstad-golf/thumb.jpg",
+    "source": "higgsfield",
+    "video": "/media/atlungstad-golf/aerial.mp4"
+  }
+}

@@ -1,0 +1,149 @@
+import Link from "next/link";
+import { getCardGeometry, getCounties, getCourses, getGeometry, toMapCourses } from "@/lib/courses";
+import { fmtRating } from "@/lib/format";
+import { CourseCard } from "@/components/CourseCard";
+import { CoursePlan } from "@/components/CoursePlan";
+import { SectionHeading } from "@/components/SectionHeading";
+import { Reveal } from "@/components/Reveal";
+import { CourseMap } from "@/components/CourseMap";
+import { HeroSearch } from "@/components/HeroSearch";
+import { CourseMedia } from "@/components/CourseMedia";
+
+const HERO_SLUG = "lofoten-golf-links";
+
+export default function Home() {
+  const courses = getCourses();
+  const hero = courses.find((c) => c.slug === HERO_SLUG)!;
+  const heroGeo = getGeometry(HERO_SLUG);
+  const featured = courses.filter((c) => c.featured).sort((a, b) => (b.ratings?.overall ?? 0) - (a.ratings?.overall ?? 0));
+  const rated = courses.filter((c) => c.ratings);
+  const top = [...rated].sort((a, b) => b.ratings!.overall - a.ratings!.overall).slice(0, 6);
+  const hardest = [...courses].filter((c) => c.difficultyIndex != null && (c.holes ?? 0) >= 18).sort((a, b) => b.difficultyIndex! - a.difficultyIndex!).slice(0, 6);
+  const scenic = [...rated].sort((a, b) => b.ratings!.scenery - a.ratings!.scenery).slice(0, 6);
+  const counties = getCounties();
+  const landsdeler = Object.entries(
+    courses.reduce<Record<string, number>>((acc, c) => {
+      if (c.landsdel) acc[c.landsdel] = (acc[c.landsdel] ?? 0) + 1;
+      return acc;
+    }, {}),
+  );
+  const order = ["Østlandet", "Sørlandet", "Vestlandet", "Midt-Norge", "Nord-Norge"];
+  landsdeler.sort((a, b) => order.indexOf(a[0]) - order.indexOf(b[0]));
+
+  return (
+    <>
+      {/* Hero */}
+      <section className="grain relative min-h-[100svh] overflow-hidden">
+        {hero.media.video || hero.media.poster ? (
+          <>
+            <div className="absolute inset-0">
+              <CourseMedia course={hero} geometry={heroGeo} variant="hero" priority />
+            </div>
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/45 to-ink/5" />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink via-transparent to-ink/50" />
+          </>
+        ) : (
+          <>
+            <div className="absolute inset-y-0 right-0 w-full opacity-60 md:w-[62%] md:opacity-100">
+              <CoursePlan geometry={heroGeo} variant="hero" animate className="h-full w-full p-[8%] md:p-[6%]" title={hero.name} />
+            </div>
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-ink via-ink/80 to-transparent md:via-ink/40" />
+          </>
+        )}
+        <div className="relative mx-auto flex min-h-[100svh] max-w-[1440px] flex-col justify-end px-6 pb-14 pt-32 md:px-10 md:pb-20">
+          <p className="eyebrow text-brass">Norges golfbaner · Redaksjonelt vurdert</p>
+          <h1 className="font-display mt-6 max-w-[14ch] text-[13vw] leading-[0.92] text-bone md:text-[7.2vw]">
+            Hver bane i&nbsp;landet, <em className="text-brass-light">målt</em> og vurdert.
+          </h1>
+          <div className="mt-10 flex flex-col gap-10 md:mt-14 md:flex-row md:items-end md:justify-between">
+            <HeroSearch />
+            <Link href={`/baner/${hero.slug}`} className="group max-w-xs text-right">
+              <span className="eyebrow block text-fog">På kartet nå</span>
+              <span className="font-display mt-2 block text-2xl text-bone group-hover:text-brass-light">{hero.name}</span>
+              <span className="tnum mt-1 block text-xs text-fog">
+                {hero.lat.toFixed(3).replace(".", ",")}° N · {hero.lng.toFixed(3).replace(".", ",")}° Ø
+              </span>
+            </Link>
+          </div>
+          <dl className="hairline tnum mt-14 grid grid-cols-3 border-t pt-6 md:max-w-2xl">
+            <div><dt className="eyebrow text-fog">Baner</dt><dd className="font-display mt-2 text-3xl md:text-4xl">{courses.length}</dd></div>
+            <div><dt className="eyebrow text-fog">Fylker</dt><dd className="font-display mt-2 text-3xl md:text-4xl">{counties.length}</dd></div>
+            <div><dt className="eyebrow text-fog">Kartlagte hull</dt><dd className="font-display mt-2 text-3xl md:text-4xl">{courses.reduce((s, c) => s + c.mappedHoles, 0).toLocaleString("nb-NO")}</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <div className="mx-auto max-w-[1440px] px-6 md:px-10">
+        {/* Featured */}
+        <section className="pt-28 md:pt-40">
+          <SectionHeading index="01" eyebrow="Utvalgt" title={<>Banene som definerer <em>norsk golf</em></>} aside="Redaksjonens utvalg — fra skogsbanene på Østlandet til links i nord." />
+          <ul className="mt-14 grid grid-cols-1 gap-x-6 gap-y-14 sm:grid-cols-2 lg:grid-cols-4">
+            {featured.map((c, i) => (
+              <Reveal as="li" key={c.slug} delay={(i % 4) * 90}>
+                <CourseCard course={c} geometry={getCardGeometry(c.slug)} index={i + 1} />
+              </Reveal>
+            ))}
+          </ul>
+        </section>
+
+        {/* Lists */}
+        <section className="pt-28 md:pt-40">
+          <SectionHeading index="02" eyebrow="Topplister" title="Rangert" aside={<Link href="/om-ratingene" className="border-b border-brass/50 pb-0.5 hover:text-bone">Slik vurderer vi →</Link>} />
+          <div className="mt-14 grid grid-cols-1 gap-14 md:grid-cols-3 md:gap-8">
+            <RankList title="Høyest rangert" items={top.map((c) => ({ slug: c.slug, name: c.name, place: c.county, value: c.ratings!.overall }))} />
+            <RankList title="Mest krevende" note="18+ hull" items={hardest.map((c) => ({ slug: c.slug, name: c.name, place: c.county, value: c.difficultyIndex! }))} />
+            <RankList title="Vakreste omgivelser" items={scenic.map((c) => ({ slug: c.slug, name: c.name, place: c.county, value: c.ratings!.scenery }))} />
+          </div>
+        </section>
+
+        {/* Map teaser */}
+        <section className="pt-28 md:pt-40">
+          <SectionHeading index="03" eyebrow="Kart" title="Fra Mandal til Nordkapp" aside={<Link href="/kart" className="border-b border-brass/50 pb-0.5 hover:text-bone">Åpne fullskjermskart →</Link>} />
+          <Reveal className="hairline mt-14 border">
+            <CourseMap courses={toMapCourses()} className="h-[70vh] min-h-[480px]" />
+          </Reveal>
+        </section>
+
+        {/* Regions */}
+        <section className="pt-28 md:pt-40">
+          <SectionHeading index="04" eyebrow="Regioner" title="Etter landsdel" />
+          <ul className="mt-10">
+            {landsdeler.map(([name, n]) => (
+              <li key={name} className="hairline border-b">
+                <Link href={`/baner?landsdel=${encodeURIComponent(name)}`} className="group flex items-baseline justify-between py-6 md:py-8">
+                  <span className="font-display text-4xl text-bone transition-all duration-500 group-hover:translate-x-3 group-hover:text-brass-light md:text-7xl">{name}</span>
+                  <span className="eyebrow tnum text-fog">{n} baner</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      </div>
+    </>
+  );
+}
+
+function RankList({ title, note, items }: { title: string; note?: string; items: { slug: string; name: string; place: string | null; value: number }[] }) {
+  return (
+    <div>
+      <div className="flex items-baseline justify-between">
+        <h3 className="eyebrow text-brass">{title}</h3>
+        {note && <span className="eyebrow text-fog">{note}</span>}
+      </div>
+      <ol className="mt-6">
+        {items.map((it, i) => (
+          <li key={it.slug} className="hairline border-t">
+            <Link href={`/baner/${it.slug}`} className="group flex items-baseline gap-4 py-4">
+              <span className="tnum w-5 text-xs text-fog">{i + 1}</span>
+              <span className="flex-1">
+                <span className="font-display block text-xl leading-tight text-bone group-hover:text-brass-light">{it.name}</span>
+                <span className="text-xs text-fog">{it.place}</span>
+              </span>
+              <span className="font-display tnum text-xl text-bone">{fmtRating(it.value)}</span>
+            </Link>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
