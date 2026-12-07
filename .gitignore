@@ -7,3 +7,4 @@ next-env.d.ts
 .osm-raw
 public/vendor
 .vercel
+.claude
